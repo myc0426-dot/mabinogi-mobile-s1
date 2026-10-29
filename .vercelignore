@@ -1,0 +1,4 @@
+*.py
+ref/
+preview*.png
+__pycache__/
