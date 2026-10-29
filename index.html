@@ -6,7 +6,11 @@
 <header class="hero"><div class="wrap">
  <p class="kicker">韓服 Season 1「聖騎士」搶先看</p>
  <h1>瑪奇 Mobile S1 新內容資料庫</h1>
- <p class="sub">先看看你會用到哪些新符文、裝備、製作品和材料。資料整理自 Inven 資料庫、攻略板和粉絲 Wiki;每筆都附來源,中文為非官方翻譯。查不到的數值會標成<span class="unc">未確認</span>。</p>
+ <p class="sub">先看看你會用到哪些新符文、裝備、製作品和材料。資料整理自 Inven 資料庫、攻略板和粉絲 Wiki;每筆都附來源,查不到的數值會標成<span class="unc">未確認</span>。</p>
+ <div class="legend"><p><b>翻譯說明</b>:名稱以中文為主,韓文原名以小字附在旁邊;搜尋中文或韓文都可以。</p>
+ <p><span class="t tw">台服官方譯名</span> 台服已有的內容,名稱照台服官方(對照 erinn.tw 台服圖鑑)。<span class="t tw">沿用台服名</span> S1 的「+」版台服還沒出,但同名低階版已有官方名。</p>
+ <p><span class="t pend">台版譯名未定</span> S1 新內容台服還沒推出,名稱為社群譯名(nipponhashi)或本站暫譯,台服上線後可能不同;有疑慮的會附「譯註」。職業名一律採台服官方(弓手、治癒師、雙刀客…)。</p>
+ <p id="trstat" class="trstat"></p></div>
  <div id="stats" class="stats"></div>
 </div></header>
 <nav class="tabs wrap" id="tabs"></nav>
@@ -15,6 +19,7 @@
  <select id="fCls"><option value="">全部職業</option></select>
  <select id="fSlot"><option value="">全部部位/設施</option></select>
  <select id="fType"><option value="">全部類型</option></select>
+ <select id="fTr"><option value="">全部譯名</option><option value="tw">只看台服官方譯名</option><option value="pend">只看台版譯名未定</option></select>
  <label class="chk"><input type="checkbox" id="fUnc"> 只看有未確認欄位的</label>
  <span id="count" class="count"></span>
 </div></section>
