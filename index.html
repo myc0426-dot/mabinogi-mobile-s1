@@ -1,71 +1,27 @@
 <!doctype html>
-<html lang="zh-Hant-TW">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>瑪奇 Mobile 韓服 S1 改版資料庫|光之神話!聖騎士</title>
-<meta name="description" content="Mabinogi Mobile 韓服 S1「光之神話!聖騎士」更新內容非官方整理,附來源與日期。">
-<link rel="stylesheet" href="css/style.css">
-</head>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瑪奇 Mobile 韓服 S1 新內容資料庫|符文・裝備・製作・材料</title>
+<link rel="stylesheet" href="css/style.css"></head>
 <body>
-<header class="hero">
-  <div class="wrap">
-    <p class="eyebrow">MABINOGI MOBILE · KR SEASON 1</p>
-    <h1>韓服 S1 改版資料庫</h1>
-    <p class="sub" id="subtitle"></p>
-    <div class="meta-row">
-      <span class="pill">資料整理日期:<b id="compiled"></b></span>
-      <span class="pill">共 <b id="count-all"></b> 項</span>
-      <span class="pill">來源 <b id="count-src"></b> 筆</span>
-    </div>
-  </div>
-</header>
-
-<main class="wrap">
-  <section class="disclaimer" aria-label="免責聲明"><strong>⚠️ 免責聲明</strong><p id="disclaimer"></p></section>
-
-  <section class="confirm card" id="confirm" aria-label="S1 確認結果">
-    <h2>🔎 「S1 改版」確認結果</h2>
-    <dl>
-      <dt>是什麼</dt><dd id="cf-what"></dd>
-      <dt>上線日期</dt><dd id="cf-date"></dd>
-      <dt>賽季期間</dt><dd id="cf-range"></dd>
-      <dt>判斷依據</dt><dd id="cf-basis"></dd>
-    </dl>
-  </section>
-
-  <div class="toolbar" id="toolbar">
-    <input id="q" type="search" placeholder="搜尋關鍵字(中文或韓文,例:符文、팔라딘、深淵)" aria-label="搜尋">
-    <select id="type" aria-label="來源類型">
-      <option value="">全部來源類型</option>
-      <option value="official">含官方公告(轉載)</option>
-      <option value="media">含媒體報導</option>
-      <option value="community">含社群整理</option>
-      <option value="fanwiki">含粉絲 Wiki</option>
-      <option value="unconfirmed">只看「未確認」</option>
-    </select>
-  </div>
-  <nav class="cats" id="cats" aria-label="分類"></nav>
-  <p class="result-info" id="result-info"></p>
-
-  <div id="list"></div>
-
-  <section class="card" id="unconfirmed-sec">
-    <h2>❓ 未確認/缺漏的部分</h2>
-    <ul id="unconfirmed"></ul>
-  </section>
-
-  <section class="card" id="sources-sec">
-    <h2>📚 來源清單</h2>
-    <p class="hint">類型說明:<span class="badge official">官方轉載</span><span class="badge media">媒體</span><span class="badge community">社群整理</span><span class="badge fanwiki">粉絲 Wiki</span><span class="badge unverified">官方(未能讀取)</span></p>
-    <ol id="sources"></ol>
-  </section>
-</main>
-
+<header class="hero"><div class="wrap">
+ <p class="kicker">韓服 Season 1「聖騎士」搶先看</p>
+ <h1>瑪奇 Mobile S1 新內容資料庫</h1>
+ <p class="sub">先看看你會用到哪些新符文、裝備、製作品和材料。資料整理自 Inven 資料庫、攻略板和粉絲 Wiki;每筆都附來源,中文為非官方翻譯。查不到的數值會標成<span class="unc">未確認</span>。</p>
+ <div id="stats" class="stats"></div>
+</div></header>
+<nav class="tabs wrap" id="tabs"></nav>
+<section class="toolbar"><div class="wrap">
+ <input id="q" type="search" placeholder="搜尋名稱、效果、材料…(韓文或中文)">
+ <select id="fCls"><option value="">全部職業</option></select>
+ <select id="fSlot"><option value="">全部部位/設施</option></select>
+ <select id="fType"><option value="">全部類型</option></select>
+ <label class="chk"><input type="checkbox" id="fUnc"> 只看有未確認欄位的</label>
+ <span id="count" class="count"></span>
+</div></section>
+<main class="wrap"><div id="list" class="grid"></div></main>
 <footer class="wrap foot">
-  <p>非官方玩家整理。中文內容為摘要/翻譯,專有名詞譯名未必與台服一致。資料檔:<code>data.json</code></p>
-  <a href="#" class="top">↑ 回到頂端</a>
+ <h2>改版時間軸</h2><ol id="timeline" class="timeline"></ol>
+ <h2>來源</h2><ul id="sources" class="sources"></ul>
+ <p class="note">本站是非官方粉絲整理;遊戲名稱與圖片版權屬 NEXON。圖片只附原站連結,沒有轉存。</p>
 </footer>
-<script src="js/app.js"></script>
-</body>
-</html>
+<script src="js/app.js"></script></body></html>

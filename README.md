@@ -1,33 +1,20 @@
-# 瑪奇 Mobile(마비노기 모바일)韓服 S1 改版資料庫
+# 瑪奇 Mobile 韓服 S1 新內容資料庫(繁中、純靜態)
 
-非官方的玩家整理網站,彙整韓服第一個賽季更新「빛의 신화! 팔라딘」(光之神話!聖騎士,2025-09-25 上線)的更新內容,並附上 S1 賽季期間(2025-09-25 ~ 2026-06-24)的後續更新時間軸。
+這是給玩家搶先看的資料庫,收錄韓服 Season 1(聖騎士)新增的符文、裝備、製作品、材料、技能、地城掉落和時裝/坐騎。
 
-## 內容
-- 9 個分類:改版總覽、新增內容、成長與系統、職業平衡、物品與裝備、生活・公會・便利、活動與獎勵、修正與已知問題、後續更新(S1 期間)
-- 每個項目都附來源連結與日期;無法確認的項目標示「未確認」
-- 關鍵字搜尋(中文/韓文)、分類篩選、來源類型篩選,手機與桌機皆可瀏覽
-
-## 檔案結構
+## 開啟方式
 ```
-index.html            頁面
-css/style.css         樣式
-js/app.js             讀取 data.json、搜尋與篩選
-data.json             所有資料(項目、來源、未確認清單)
-tools_build_data.py   產生 data.json 的腳本(修改資料可改這支後重新執行)
-preview.png           預覽截圖
+python3 -m http.server 8765   # 打開 http://localhost:8765/
 ```
+頁面用 fetch 讀取 data.json,所以不能直接用 file:// 開啟。
 
-## 本機預覽
-頁面會用 fetch 讀取 data.json,直接雙擊開檔案可能無法載入,請用本機伺服器:
-```bash
-cd mabinogi-mobile-s1
-python3 -m http.server 8000
-# 瀏覽器開啟 http://localhost:8000
-```
+## 結構
+- `index.html`、`css/style.css`、`js/app.js`:分成 7 個分頁,用卡片呈現。可搜尋名稱、效果與取得方式,也能依職業、部位、類型篩選,或只看含未確認欄位的項目。網址 hash 可直接連到指定分頁,例如 `#craft`。
+- `data.json`:`{generated, sources, items[], timeline[]}`。每個 item 都有 `src`(來源 key)和 `unconfirmed`(未確認欄位)。
+- `build_db.py`(以及 `runes_wae.py`、`runes_acc.py`):產生 data.json。執行方式:`python3 build_db.py data.json`。
 
-## 資料來源與注意事項
-- 資料整理日期:2026-10-29
-- 主要來源:韓國媒體(ZDNet Korea、Inven、MHN、Gametoc 等)、Inven 社群整理與轉載的官方公告、DCinside 轉載公告、粉絲 Wiki、巴哈姆特討論串
-- 官方網站更新說明頁為動態頁面,本次未能直接讀取原文;若與官方公告有出入,以官方為準
-- 中文內容為摘要與翻譯,專有名詞譯名未必與台服一致
-- 本專案與 Nexon、Devcat 無關
+## 原則
+- 每筆資料都附來源。查不到的就標「未確認」,不自行推測。
+- 中文譯名是非官方翻譯,韓文原名會保留。
+- 圖片只放原站連結,不下載或轉存。
+- 主要來源:Inven 마비노기 모바일 룬 DB 與攻略/情報板、namu.wiki、nipponhashi、粉絲部落格、媒體報導。完整清單見頁尾或 data.json。

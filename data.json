@@ -1,1765 +1,7000 @@
 {
- "meta": {
-  "title": "마비노기 모바일 韓服 S1 改版資料庫",
-  "subtitle": "Mabinogi Mobile 韓服 S1「光之神話!聖騎士」(2025-09-25)更新整理",
-  "compiledDate": "2026-10-29",
-  "disclaimer": "本頁為玩家個人整理的非官方資料,內容來自公開網頁(韓國媒體、Inven 社群整理與轉載公告、粉絲 Wiki 等)的摘要與中文翻譯,可能有疏漏或錯誤,請以官方公告為準。與 Nexon、Devcat 無關;遊戲名稱與相關內容之權利屬原權利人。每項皆附來源連結與日期;找不到或無法確認的項目標示「未確認」。韓文原文的中文為翻譯整理。",
-  "confirmation": {
-   "what": "韓服第一個賽季更新「빛의 신화! 팔라딘」(光之神話!聖騎士)",
-   "date": "2025-09-25(週四)",
-   "seasonRange": "S1:2025-09-25 ~ 2026-06-24;S2「빛과 어둠」自 2026-06-25 起",
-   "basis": "多家韓國媒體(ZDNet Korea、Inven、MHN 等)2025-09-25 報導均稱此為首個賽季更新;S2 上線日由媒體與粉絲 Wiki 交叉佐證。"
+ "generated": "2026-10-29",
+ "sources": {
+  "inv_rune": {
+   "title": "Inven 符文資料庫(시즌 1 篩選)",
+   "url": "https://mabimo.inven.co.kr/db/rune",
+   "date": "2026-10 存取"
+  },
+  "inv_skill": {
+   "title": "Inven 攻略板:직업별 신규 스킬 모음",
+   "url": "https://www.inven.co.kr/board/mabimo/6366/582",
+   "date": "2025-09-25"
+  },
+  "inv_patch": {
+   "title": "Inven 攻略板:시즌 1 업데이트 패치 노트 요약",
+   "url": "https://www.inven.co.kr/board/mabimo/6366/577",
+   "date": "2025-09-24"
+  },
+  "inv_proc": {
+   "title": "Inven 攻略板:5레벨 가공 시설 제작 리스트",
+   "url": "https://www.inven.co.kr/board/mabimo/6366/588",
+   "date": "2025-09-30"
+  },
+  "inv_trade": {
+   "title": "Inven 攻略板:이멘 마하 NPC 물물 교환 리스트",
+   "url": "https://www.inven.co.kr/board/mabimo/6366/583",
+   "date": "2025-09-26"
+  },
+  "inv_trans": {
+   "title": "Inven 攻略板:초월 각인 방법 및 재료",
+   "url": "https://www.inven.co.kr/board/mabimo/6366/606",
+   "date": "2025-11-13"
+  },
+  "inv_cos": {
+   "title": "Inven 攻略板:신규 전설 의상 및 시즌, 패키지 의상들 모음",
+   "url": "https://www.inven.co.kr/board/mabimo/6366/575",
+   "date": "2025-09-24"
+  },
+  "inv_wcraft": {
+   "title": "Inven 攻略板:「무기 제작」 총정리(S0 基準)",
+   "url": "https://www.inven.co.kr/board/mabimo/6366/130",
+   "date": "2025-04-20"
+  },
+  "blog_lohol": {
+   "title": "tistory loholynight:팔라딘 변신/룬/인챈트/생활 정리",
+   "url": "https://loholynight.tistory.com/101",
+   "date": "2025-09-27"
+  },
+  "blog_master": {
+   "title": "tistory angelling:클래스 마스터 엠블럼 정리",
+   "url": "https://angelling.tistory.com/464133",
+   "date": "2025-10-21"
+  },
+  "namu_trans": {
+   "title": "namu.moe 鏡像:마비노기 모바일/변신",
+   "url": "https://namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EB%B3%80%EC%8B%A0",
+   "date": "2026-10 存取"
+  },
+  "nippon_pal": {
+   "title": "nipponhashi:S0→S1 팔라딘 준비 가이드",
+   "url": "https://mabinogimobile.nipponhashi.com/ko/guides/s0-to-s1-paladin-prep/",
+   "date": "2026-10 存取"
+  },
+  "thewiki_dg": {
+   "title": "thewiki:마비노기 모바일/던전(페카·페론 고분)",
+   "url": "https://thewiki.kr/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC%2F%EB%8D%98%EC%A0%84",
+   "date": "2026-10 存取"
+  },
+  "vortex": {
+   "title": "Vortex Gaming:시즌1 은동전 사용법(던전 vs 사냥터 보상)",
+   "url": "https://vortexgaming.io/postdetail/561744",
+   "date": "2025-10"
+  },
+  "gametoc": {
+   "title": "게임톡:S1 룬 규격·획득처",
+   "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=102078",
+   "date": "2025-09"
+  },
+  "mabiwiki_sen": {
+   "title": "mabiwiki(日文攻略):センマイ平原",
+   "url": "https://www.mabiwiki.com/regions/senmag-plain",
+   "date": "2026-10 存取"
   }
  },
- "categories": [
-  {
-   "id": "overview",
-   "name": "改版總覽",
-   "icon": "🧭",
-   "desc": "S1 是什麼、何時上線、依據為何"
-  },
-  {
-   "id": "content",
-   "name": "新增內容",
-   "icon": "🗺️",
-   "desc": "新地區、副本、深淵、Boss、變身"
-  },
-  {
-   "id": "growth",
-   "name": "成長與系統",
-   "icon": "⚔️",
-   "desc": "等級、符文、寶石、附魔、刻印"
-  },
-  {
-   "id": "balance",
-   "name": "職業平衡",
-   "icon": "⚖️",
-   "desc": "各職業技能與數值調整"
-  },
-  {
-   "id": "items",
-   "name": "物品與裝備",
-   "icon": "🎒",
-   "desc": "重量、時裝套裝、升級卡"
-  },
-  {
-   "id": "life",
-   "name": "生活・公會・便利",
-   "icon": "🏡",
-   "desc": "生活技能、公會、介面與便利功能"
-  },
-  {
-   "id": "events",
-   "name": "活動與獎勵",
-   "icon": "🎁",
-   "desc": "上線活動、補償、通行證"
-  },
-  {
-   "id": "fixes",
-   "name": "修正與已知問題",
-   "icon": "🛠️",
-   "desc": "維護修正、確認中現象"
-  },
-  {
-   "id": "followup",
-   "name": "後續更新(S1 期間)",
-   "icon": "📅",
-   "desc": "S1 賽季內陸續追加的內容"
-  }
- ],
- "sources": [
-  {
-   "id": "inven-6363",
-   "title": "Inven|시즌 1 업데이트 패치 노트 요약(玩家 Narru 整理)",
-   "publisher": "Inven 玩家整理(轉述官方 9/25 更新說明)",
-   "url": "https://www.inven.co.kr/board/mabimo/6259/6363",
-   "date": "2025-09-24",
-   "type": "community"
-  },
-  {
-   "id": "inven-6359",
-   "title": "Inven|시즌 1 밸런스 패치 부분만(職業平衡摘錄)",
-   "publisher": "Inven 玩家整理(轉述官方平衡調整)",
-   "url": "https://www.inven.co.kr/board/mabimo/6259/6359",
-   "date": "2025-09-24",
-   "type": "community"
-  },
-  {
-   "id": "inven-6364",
-   "title": "Inven|강화 수치 유지 관련 공지(導演 이진훈)",
-   "publisher": "Inven 轉載官方公告",
-   "url": "https://www.inven.co.kr/board/mabimo/6259/6364",
-   "date": "2025-09-24",
-   "type": "official"
-  },
-  {
-   "id": "gametoc-102297",
-   "title": "게임톡|마비노기 모바일 “강화 레벨 하락 구간 없앤다”",
-   "publisher": "遊戲媒體(Gametoc)",
-   "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=102297",
-   "date": "2025-09-24",
-   "type": "media"
-  },
-  {
-   "id": "daum-showcase",
-   "title": "게임톡(Daum 轉載)|마비노기 모바일 “제대로 바뀌니 신규, 복귀 모두 오세요”(빅 캠프파이어 쇼케이스整理)",
-   "publisher": "遊戲媒體(Gametoc)",
-   "url": "https://v.daum.net/v/20250919233646712",
-   "date": "2025-09-19",
-   "type": "media"
-  },
-  {
-   "id": "youthdaily",
-   "title": "유스데일리|넥슨 '마비노기 모바일' 첫 시즌 업데이트 공개…'BIG CAMPFIRE'",
-   "publisher": "新聞媒體",
-   "url": "https://www.youthdaily.co.kr/news/article.html?no=196855",
-   "date": "2025-09-20",
-   "type": "media"
-  },
-  {
-   "id": "mhn-464028",
-   "title": "MHN|'마비노기 모바일' 첫 시즌 대규모 업데이트…패치노트 분량만 약 '4만 7천자'",
-   "publisher": "新聞媒體",
-   "url": "https://mhnse.com/news/articleView.html?idxno=464028",
-   "date": "2025-09-25",
-   "type": "media"
-  },
-  {
-   "id": "zdnet",
-   "title": "ZDNet Korea|넥슨 '마비노기 모바일', 첫 시즌 '빛의 신화 팔라딘' 업데이트",
-   "publisher": "新聞媒體",
-   "url": "https://zdnet.co.kr/view/?no=20250925121645",
-   "date": "2025-09-25",
-   "type": "media"
-  },
-  {
-   "id": "inven-webzine",
-   "title": "웹진 인벤|마비노기 모바일, 첫 번째 시즌 '빛의 신화! 팔라딘' 업데이트",
-   "publisher": "遊戲媒體(Inven)",
-   "url": "https://www.inven.co.kr/webzine/news/?news=309923",
-   "date": "2025-09-25",
-   "type": "media"
-  },
-  {
-   "id": "inven-5703",
-   "title": "Inven|9월 확인 중인 현상 안내(轉載官方「確認中現象」公告)",
-   "publisher": "Inven 轉載官方公告",
-   "url": "https://www.inven.co.kr/board/mabimo/6259/5703",
-   "date": "2025-09-04",
-   "type": "official"
-  },
-  {
-   "id": "dc-enban",
-   "title": "DCinside 에반 마이너 갤러리|9/25(목) 정기점검 안내(轉載官方維護公告)",
-   "publisher": "DCinside 轉載官方公告",
-   "url": "https://gall.dcinside.com/mgallery/board/view/?id=enban&no=36816",
-   "date": "2025-09-24",
-   "type": "official"
-  },
-  {
-   "id": "inven-6614",
-   "title": "Inven|저녁 8시까지 임시점검입니다(10/2 臨時維護公告)",
-   "publisher": "Inven 轉載官方公告",
-   "url": "https://www.inven.co.kr/board/mabimo/6259/6614",
-   "date": "2025-10-02",
-   "type": "official"
-  },
-  {
-   "id": "inven-6751",
-   "title": "Inven|암흑술사 등장 10/16(목) 업데이트 노트",
-   "publisher": "Inven 轉載官方更新說明",
-   "url": "https://www.inven.co.kr/board/mabimo/6259/6751",
-   "date": "2025-10-15",
-   "type": "official"
-  },
-  {
-   "id": "newspim",
-   "title": "뉴스핌|넥슨 '마비노기 모바일' 신규 힐러 클래스 '암흑술사' 업데이트",
-   "publisher": "新聞媒體",
-   "url": "https://www.newspim.com/news/view/20251016000966",
-   "date": "2025-10-16",
-   "type": "media"
-  },
-  {
-   "id": "inven-6948",
-   "title": "Inven|타바르타스 레이드와 함께, 새로운 소식을 전해드립니다(導演公告)",
-   "publisher": "Inven 轉載官方公告",
-   "url": "https://www.inven.co.kr/board/mabimo/6259/6948",
-   "date": "2025-11-06",
-   "type": "official"
-  },
-  {
-   "id": "gameple",
-   "title": "게임플|\"13일 타바르타스 레이드\" 마비노기 모바일 로드맵 총정리",
-   "publisher": "遊戲媒體(Gameple)",
-   "url": "https://www.gameple.co.kr/news/articleView.html?idxno=214381",
-   "date": "2025-11",
-   "type": "media"
-  },
-  {
-   "id": "inven-7212",
-   "title": "Inven|시즌 2 일정 내년 6월로 나왔네요(轉載官方開發者筆記)",
-   "publisher": "Inven 轉載官方公告",
-   "url": "https://www.inven.co.kr/board/mabimo/6259/7212",
-   "date": "2025-12-12",
-   "type": "official"
-  },
-  {
-   "id": "inven-7233",
-   "title": "Inven|12/18(목) 업데이트 노트 요약",
-   "publisher": "Inven 玩家整理(含官方說明)",
-   "url": "https://www.inven.co.kr/board/mabimo/6259/7233",
-   "date": "2025-12-17",
-   "type": "community"
-  },
-  {
-   "id": "tgdaily",
-   "title": "더게임스데일리|'마비노기 모바일' 겨울 대형 업데이트 단행",
-   "publisher": "新聞媒體",
-   "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=401461",
-   "date": "2025-12-18",
-   "type": "media"
-  },
-  {
-   "id": "pointdaily",
-   "title": "포인트데일리|마비노기 모바일, 25일 시즌2 '빛과 어둠' 대규모 업데이트",
-   "publisher": "新聞媒體",
-   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=308991",
-   "date": "2026-06-21",
-   "type": "media"
-  },
-  {
-   "id": "nph-s0s1",
-   "title": "마비노기 모바일 Wiki DB|시즌0→1 회고(粉絲站整理)",
-   "publisher": "粉絲 Wiki 站(非官方)",
-   "url": "https://mabinogimobile.nipponhashi.com/ko/guides/s0-to-s1-paladin-prep/",
-   "date": "2026-10-23",
-   "type": "fanwiki"
-  },
-  {
-   "id": "nph-darkmage",
-   "title": "마비노기 모바일 Wiki DB|암흑술사 1년(粉絲站整理)",
-   "publisher": "粉絲 Wiki 站(非官方)",
-   "url": "https://mabinogimobile.nipponhashi.com/ko/guides/kr-dark-mage-one-year/",
-   "date": "2026-10",
-   "type": "fanwiki"
-  },
-  {
-   "id": "nph-season",
-   "title": "마비노기 모바일 Wiki DB|시즌 교체: 무엇이 남고 무엇이 초기화되나(粉絲站整理)",
-   "publisher": "粉絲 Wiki 站(非官方)",
-   "url": "https://mabinogimobile.nipponhashi.com/ko/season/",
-   "date": "2026-08",
-   "type": "fanwiki"
-  },
-  {
-   "id": "bahamut-3374",
-   "title": "巴哈姆特 瑪奇 Mobile 哈啦板|【閒聊】一些可能S1會新增的系統及戰鬥內容",
-   "publisher": "巴哈姆特玩家討論(內含台服公告抄錄)",
-   "url": "https://forum.gamer.com.tw/C.php?bsn=32564&snA=3374",
-   "date": "2026-10-23",
-   "type": "community"
-  },
-  {
-   "id": "official-devnote",
-   "title": "官方網站|9/25 更新說明(Devnote 3303715)",
-   "publisher": "官方網站(動態頁面,本次未能讀取內文)",
-   "url": "https://mabinogimobile.nexon.com/News/Devnote/3303715",
-   "date": "2025-09-25",
-   "type": "unverified"
-  },
-  {
-   "id": "official-update-3311104",
-   "title": "官方網站|12/18 更新說明(Update 3311104)",
-   "publisher": "官方網站(連結出自 Inven 12/18 整理文,本次未能讀取內文)",
-   "url": "https://mabinogimobile.nexon.com/News/Update/3311104",
-   "date": "2025-12-18",
-   "type": "unverified"
-  }
- ],
  "items": [
   {
-   "id": "o1",
-   "cat": "overview",
-   "title": "「S1 改版」= 韓服第一個賽季「光之神話!聖騎士」",
-   "summary": "韓服 2025-09-25 上線第一個賽季更新「빛의 신화! 팔라딘」(光之神話!聖騎士)。S1 賽季期間為 2025-09-25 至 2026-06-24,2026-06-25 起進入 S2「빛과 어둠」。本站以 9/25 的改版內容為主體,之後 S1 期間的追加更新另列於「後續更新」。",
-   "details": [
-    "依據:ZDNet、Inven 等多家媒體 2025-09-25 報導均稱此為「첫 번째 시즌」更新。",
-    "S1 結束日:S2 於 2026-06-25 上線(媒體報導),粉絲 Wiki 同樣標示 S1 為 2025-09-25~2026-06-24。",
-    "官方曾說明 S1 預計為期約 9 個月。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "zdnet",
-    "inven-webzine",
-    "pointdaily",
-    "nph-season",
-    "inven-7212"
-   ],
-   "ko": "빛의 신화! 팔라딘 / 시즌1",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "o2",
-   "cat": "overview",
-   "title": "改版主題與重點一覽",
-   "summary": "9/25 改版重點:新地區伊門瑪哈(이멘마하)與主線第 3 章、聖騎士變身、等級上限 65→85、★8 符文與神話符文、符文系統大改、附魔增幅與藍月之印、新深淵與副本、公會與生活內容擴充。",
-   "details": [
-    "官方更新說明據報導全文約 4.7 萬字(MHN),本站為整理摘要,並非全文。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "mhn-464028",
-    "zdnet",
-    "inven-6363"
-   ],
-   "ko": null,
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "o3",
-   "cat": "overview",
-   "title": "改版前的預告:BIG CAMPFIRE 線上展示會",
-   "summary": "2025-09-19 舉行線上展示會「빅 캠프파이어」,由導演이진훈 介紹 S1 內容與後續路線圖,並回答玩家事前蒐集的約 2.4 萬個問題。",
-   "details": [
-    "路線圖預告:9/25 改版→10/2 巴里深淵→10/16 暗黑術士→11 月塔巴爾塔斯(타바르타스)團隊副本與超越刻印→下半年 My Home(마이홈)。",
-    "導演表示已設立官網「확인 중인 현상」(確認中現象)公布欄,以更透明地公開問題處理進度。"
-   ],
-   "date": "2025-09-19",
-   "sources": [
-    "daum-showcase"
-   ],
-   "ko": "빅 캠프파이어",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "o4",
-   "cat": "overview",
-   "title": "9/25 定期維護與改版前一天的公告",
-   "summary": "9/25 00:00~09:00 定期維護;維護後舊的冒險家通行證結束、新一期開始。9/24 另有導演發布「強化數值維持」公告(見成長與系統)。",
-   "details": [
-    "維護時間以 DCinside 轉載的官方公告為準;依 Inven 摘要,官方亦有針對舊通行證未領獎勵的處理說明。"
-   ],
-   "date": "2025-09-24",
-   "sources": [
-    "dc-enban",
-    "inven-6364"
-   ],
-   "ko": null,
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "o5",
-   "cat": "overview",
-   "title": "台服對應時間:未確認",
-   "summary": "使用者所在的台服(2026-07-22 開服)尚未有官方公告說明何時、以何名稱實裝與韓服 S1 相同的內容。巴哈姆特有玩家整理台服公告抄錄,但屬玩家推測。",
-   "details": [
-    "粉絲 Wiki 指出:截至其整理時,台灣官方未公布過內容賽季的名稱或日期。",
-    "巴哈討論串中提到的「11/25 改版」等說法為玩家個人推測,我們沒有找到官方確認。"
-   ],
-   "date": null,
-   "sources": [
-    "nph-season",
-    "bahamut-3374"
-   ],
-   "ko": null,
-   "unconfirmed": true,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "o6",
-   "cat": "overview",
-   "title": "官方 9/25 更新說明原文:未能直接讀取",
-   "summary": "官方網站更新說明頁(Devnote 3303715)為動態載入頁面,本次無法取得內文;本站 9/25 內容主要來自 Inven 玩家整理、媒體報導與展示會整理。若與官方原文有出入,請以官方為準。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "official-devnote"
-   ],
-   "ko": null,
-   "unconfirmed": true,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "c1",
-   "cat": "content",
-   "title": "新地區:伊門瑪哈(이멘 마하)",
-   "summary": "原作中的領地在手遊升格為王國,是新主線「女神降臨 第 3 章:聖騎士」的舞台。王宮需完成主線後才能進入。",
-   "details": [
-    "城內酒館「베안루아」僅在艾琳時間 18:00~06:00 營業。",
-    "新增伊門瑪哈偵察打工(10/16 更新加入)。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "daum-showcase",
-    "zdnet"
-   ],
-   "ko": "이멘 마하",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": "地名中文譯名未確認;台服抄錄中疑似為「艾明馬夏」(依上下文對應推定)。"
-  },
-  {
-   "id": "c2",
-   "cat": "content",
-   "title": "主線「女神降臨 第 3 章:聖騎士」",
-   "summary": "劇情圍繞루에리(Rueri)、其弟리안(Lian)與宰相에스라스(Estras)的衝突;玩家加入騎士團,最終覺醒為「光之騎士」聖騎士。通關可解鎖聖騎士變身。",
-   "details": [
-    "人名中文譯名未確認,保留韓文。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "zdnet",
-    "youthdaily",
-    "daum-showcase"
-   ],
-   "ko": "여신강림 3장: 팔라딘",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "c3",
-   "cat": "content",
-   "title": "新狩獵場:센마이 平原(센마이 평원)",
-   "summary": "新增狩獵場與野外 Boss「토르모그」(據說是向荒野女巫學習咒術的巨魔)。擊敗 Boss 有稱號,並可掉落比星之印更強的「藍月之印」。另新增「雲之荒野」非常困難難度(Lv74 限制)。",
-   "details": [
-    "位置記載不一致:Inven 整理寫「班霍爾(반호르)北方」,展示會整理寫「伊門瑪哈東方」,未確認哪個正確。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "daum-showcase",
-    "mhn-464028"
-   ],
-   "ko": "센마이 평원 / 토르모그",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "c4",
-   "cat": "content",
-   "title": "新副本:페카 古墳、페론 古墳",
-   "summary": "一般副本,設定為古代王國雙子君主之墓,Boss 為데미리치(데미리지)與마스터 리치,會大量召喚不死生物,適合一對多的職業。",
-   "details": [
-    "入場等級:페카 Lv65、페론 Lv68。",
-    "馬斯特리치在原作中是페카上位副本的 Boss。",
-    "會掉落新賽季符文。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "daum-showcase",
-    "mhn-464028"
-   ],
-   "ko": "페카 고분 / 페론 고분",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "c5",
-   "cat": "content",
-   "title": "既有副本新增難度",
-   "summary": "巴里 1・2 礦區新增「非常困難」(入場 Lv80/81);每日打工副本(黃金、觸媒、寶石)各新增第 4 階難度;雲之荒野新增非常困難。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363"
-   ],
-   "ko": "바리 1·2광구 매우 어려움",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "c6",
-   "cat": "content",
-   "title": "新增深層副本:콜헨 北方・南方廢墟",
-   "summary": "콜헨 的北方廢墟與南方廢墟新增深層副本,入場等級分別為 Lv80、Lv85。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "youthdaily"
-   ],
-   "ko": "콜헨 심층 던전",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "c7",
-   "cat": "content",
-   "title": "新深淵:巴里深淵(바리 어비스)",
-   "summary": "取代馬斯深淵(마스 어비스),2025-10-02 06:00 開放。共三區:지하 대공동、혼돈의 신전、부활의 신단;難度為入門/困難/非常困難。",
-   "details": [
-    "入場:Lv85 並完成相關任務;所需戰力 20,000/30,000/35,000。",
-    "與以往不同:需時間攻擊(タイムアタック)成功才能進下一難度;若隊長已達成,可「搭便車」進入。",
-    "Boss 包含마라크(機械兵器)、베스키아(幻覺)、네베론(長槍)。",
-    "產出新資源「深淵魔石」與「變異深淵魔石」。",
-    "「非常困難」實際延至 10/20 06:00 開放(見後續更新)。"
-   ],
-   "date": "2025-10-02",
-   "sources": [
-    "inven-6363",
-    "youthdaily",
-    "daum-showcase",
-    "inven-6751"
-   ],
-   "ko": "바리 어비스",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "c8",
-   "cat": "content",
-   "title": "深淵入場限制解除與馬斯深淵結束",
-   "summary": "9/25 起,深淵入場限制解除,4 人以下隊伍也能自由挑戰;馬斯深淵於 10/2 結束,舊成就依難度轉移為巴里深淵對應成就,進行中的紀錄一併轉移。",
-   "details": [
-    "提醒:想領馬斯深淵最後一次週結算者,需在 10/2 前完成。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "daum-showcase",
-    "inven-6363"
-   ],
-   "ko": "어비스 입장 제한 해제",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "c9",
-   "cat": "content",
-   "title": "神秘副本(미스틱 던전)",
-   "summary": "單人副本,目標是擊敗「미스틱 골렘」。只能用「次元鑰匙(차원 열쇠)」進入,可獲得★2高級~★8神話符文刻印裝備與超越精髓(초월의 정수)。",
-   "details": [
-    "鑰匙來源包括冒險家高級通行證等管道;一般/深層副本與狩獵場通關也會掉落。",
-    "골렘 等級可從頭上的神秘骰子方塊顏色判斷,攻擊時隨機提升;達到神話階段時才會掉神話符文。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "daum-showcase"
-   ],
-   "ko": "미스틱 던전",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "c10",
-   "cat": "content",
-   "title": "聖騎士變身(팔라딘 변신)",
-   "summary": "完成主線後解鎖的全職業通用強化變身:持續 20 秒,攻擊 +5%、防禦 +10%、最大體力 +10%、每秒回復 5% 體力。解除時對周圍敵人造成傷害並使其暈眩。",
-   "details": [
-    "戰鬥中一次;變身中可使用 1~5 號技能,必殺技改為專用的「解除變身」技(釋放衝擊波)。",
-    "變身條與必殺條的關係:展示會整理說「分開累積」,後來台服公告抄錄寫「必殺資源增加時同量充能」,兩者描述不同,以官方為準。",
-    "導演在 Q&A 說明:剛上線沒有成長要素,之後會追加專用等級與專用裝備「神器(아티팩트)」。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "daum-showcase",
-    "bahamut-3374"
-   ],
-   "ko": "팔라딘 변신",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": "「聖騎士」為台服公告抄錄的用詞。"
-  },
-  {
-   "id": "c11",
-   "cat": "content",
-   "title": "玻璃吉布寧(글라스기브넨)團隊副本新增偶遇",
-   "summary": "玻璃吉布寧團隊副本「非常困難」難度新增「偶遇」(隨機配對)功能。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "daum-showcase"
-   ],
-   "ko": "글라스기브넨 매우 어려움 우연한 만남",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "g1",
-   "cat": "growth",
-   "title": "等級上限 65 → 85",
-   "summary": "角色最高等級由 65 提升到 85。官方用「성장의 재미」(成長樂趣)說明這次擴充。85 級是巴里深淵入場條件之一。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "mhn-464028",
-    "zdnet",
-    "inven-6363"
-   ],
-   "ko": null,
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "g2",
-   "cat": "growth",
-   "title": "大師徽章(마스터 엠블럼)",
-   "summary": "角色 Lv85、職業 Lv65 後,於伊門瑪哈 NPC 아이던 購買。每職業 1 種,改變被動技能:有的強化原被動(如火焰術士、樂師),有的直接換成新技能(如魔法師可用原作玩家熟悉的雷電組合)。",
-   "details": [
-    "完成任務「도약의 증표」後開啟商店(粉絲 Wiki)。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "daum-showcase",
-    "youthdaily",
-    "inven-6363",
-    "nph-s0s1"
-   ],
-   "ko": "마스터 엠블럼",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "g3",
-   "cat": "growth",
-   "title": "新賽季符文總量(★8 傳說/神話)",
-   "summary": "新增大量 S1 符文。Inven 整理數量:全部新符文為武器 61、防具 106、徽章 31、飾品 206;其中★8 傳說為武器 21、防具 53、徽章 9、飾品 152;★8 神話為武器 4、防具 8。",
-   "details": [
-    "展示會說法為「武器 21、防具 53、徽章 9、各職業飾品符文 2 種」,與整理文的飾品數量(152)口徑不同,可能是統計對象不同,未確認。",
-    "取得途徑:符文晉升、페카/페론 副本、센마이 平原、巴里深淵與 9/25 後新增區域。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "daum-showcase"
-   ],
-   "ko": "신규 룬",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "g4",
-   "cat": "growth",
-   "title": "符文星級體系:S1 為 ★2~★8",
-   "summary": "舊賽季(S0)符文從 0 星到 6 星;S1 起從 2 星開始、最高 8 星。S1 符文新增關鍵字:覺醒(각성,長冷卻高爆發的徽章效果)、累積(누적)、缺陷(결함,強力效果附帶懲罰)。",
-   "details": [
-    "舊 S0 符文不必馬上換,因其獨特效果仍有優點(展示會說法)。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "daum-showcase",
-    "inven-6363"
-   ],
-   "ko": "각성 / 누적 / 결함",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "g5",
-   "cat": "growth",
-   "title": "神話符文(신화 룬)",
-   "summary": "與傳說同為 8 星,但效果更強,只能 100% 掉落取得,且可強化。例:武器符文「만 갈래 물길」基礎攻擊 +15%,職業等級每 50 級再 +1%(上限 +20%),最終 +35%;防具符文「영원」攻擊 +10% 並移除所有裝備的缺陷效果。",
-   "details": [
-    "12/18 調整:「영원」改為技能與普攻傷害 +15%(見後續更新)。",
-    "神話符文也可登錄到「記憶中的符文」並進行記憶刻印。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "daum-showcase",
-    "inven-7233"
-   ],
-   "ko": "신화 룬",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "g6",
-   "cat": "growth",
-   "title": "記憶中的符文與記憶刻印(기억 중인 룬 / 기억 각인)",
-   "summary": "獲得 ★8 傳說符文時會被記錄在「記憶中的符文」,之後可隨時用「記憶刻印」刻到目前裝備的武器。改造與刻印設定的能力值會繼承;同星級、同稀有度時可任意切換。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "daum-showcase",
-    "inven-6363"
-   ],
-   "ko": "기억 중인 룬 / 기억 각인",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "g7",
-   "cat": "growth",
-   "title": "符文語(룬 워드)",
-   "summary": "依已收集的符文組合,可選擇符文語效果,依符文語等級最多選 5 個。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "daum-showcase"
-   ],
-   "ko": "룬 워드",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "g8",
-   "cat": "growth",
-   "title": "未知符文(미지의 룬)保底系統",
-   "summary": "S1 ★8 傳說晉升失敗或分解時獲得「未知符文碎片」,集滿後可兌換尚未取得過的 ★8 傳說符文(保底)。",
-   "details": [
-    "原本用深淵貨幣購買 ★6 傳說的「固定價」方式,改為機率取得,並以記憶系統與未知符文補償。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "daum-showcase",
-    "inven-6363"
-   ],
-   "ko": "미지의 룬 / 정가 폐지",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "g9",
-   "cat": "growth",
-   "title": "符文晉升規則改寫",
-   "summary": "舊 S0 符文晉升表被整張替換,晉升失敗也有補償。原則上「別急著分解,盡量拿去晉升」。",
-   "details": [
-    "S1 ★7 史詩符文當材料晉升失敗,會得到同部位的「未知符文碎片」。",
-    "晉升材料需同賽季才能混用(粉絲 Wiki)。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "daum-showcase",
-    "nph-s0s1"
-   ],
-   "ko": "룬 승급 결과 변경",
-   "unconfirmed": false,
-   "tags": [],
-   "table": {
-    "head": [
-     "材料(同部位 3 個)",
-     "結果",
-     "機率",
-     "備註"
-    ],
-    "rows": [
-     [
-      "S0 ★5 史詩",
-      "S0 ★6 傳說",
-      "10%",
-      "不再需要煉金觸媒"
-     ],
-     [
-      "",
-      "S1 ★6 菁英",
-      "40%",
-      ""
-     ],
-     [
-      "",
-      "S1 ★5 稀有",
-      "50%",
-      ""
-     ],
-     [
-      "S0 ★6 傳說",
-      "S1 ★7 史詩",
-      "40%",
-      "原本無法晉升"
-     ],
-     [
-      "",
-      "S1 ★6 菁英",
-      "60%",
-      ""
-     ]
-    ]
-   },
-   "note": null
-  },
-  {
-   "id": "g10",
-   "cat": "growth",
-   "title": "強化數值維持公告(9/24)",
-   "summary": "展示會後玩家擔心把高星符文刻在已強化的低星裝備上會掉強化等級。導演 이진훈 宣布調整:★7~★8 符文每 1 強化所需點數改成與 ★6 相同,不會再出現強化等級下降的區間。",
-   "details": [
-    "展示會 Q&A 也說明:神話 8 星刻傳說 8 星,因為同級所需點數相同,強化等級維持。"
-   ],
-   "date": "2025-09-24",
-   "sources": [
-    "inven-6364",
-    "gametoc-102297",
-    "daum-showcase"
-   ],
-   "ko": "강화 레벨 하락 구간 제거",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "g11",
-   "cat": "growth",
-   "title": "新附魔與附魔增幅(인챈트 증폭)",
-   "summary": "新增 9 種附魔卷軸(防具、飾品、徽章各 3 種),基礎效果高於舊版。新系統「附魔增幅」可分 2 階段強化,在提爾科內爾 NPC 라사或던바튼 NPC 스튜어트處進行,需「增幅碎片」。",
-   "details": [
-    "第 1 次增幅固定提升基礎攻擊力效果;其他增幅效果與數值依機率。",
-    "改用別的附魔卷軸時,增幅資訊會保留(官方增幅指南,粉絲 Wiki 轉述);分解裝備或當性能改善材料則會消失。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "youthdaily",
-    "nph-s0s1",
-    "bahamut-3374"
-   ],
-   "ko": "인챈트 증폭",
-   "unconfirmed": false,
-   "tags": [],
-   "table": {
-    "head": [
-     "類型",
-     "增幅前",
-     "第 1 次",
-     "第 2 次"
-    ],
-    "rows": [
-     [
-      "舊附魔(固定值)",
-      "攻擊力 +100",
-      "+110",
-      "+120"
-     ],
-     [
-      "舊附魔(百分比)",
-      "攻擊力 +1.00%",
-      "+1.10%",
-      "+1.20%"
-     ],
-     [
-      "新附魔(固定值)",
-      "攻擊力 +170",
-      "+187",
-      "+204*"
-     ],
-     [
-      "新附魔(百分比)",
-      "攻擊力 +1.50%",
-      "+1.60%",
-      "+1.70%"
-     ]
-    ]
-   },
-   "note": "*204 取自粉絲 Wiki;Inven 原表格該格缺漏。"
-  },
-  {
-   "id": "g12",
-   "cat": "growth",
-   "title": "藍月之印(푸른 달의 인장)",
-   "summary": "星之印的上位版本。可用在已套用星之印的欄位,已套用的欄位也能再次使用,像附魔一樣變更 2 種能力值。由센마이 平原野外 Boss 掉落。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "daum-showcase"
-   ],
-   "ko": "푸른 달의 인장",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "g13",
-   "cat": "growth",
-   "title": "寶石擴充:史詩稀有度「스타프리즘S」",
-   "summary": "新增史詩稀有度寶石。用 3 個星稜鏡(스타프리즘)100% 晉升;晉升時技能標籤會隨機改變,使用 5 個「寶石技能精製器」可保留原標籤。另新增 헬리오도르/그린 헬리오도르 的合成配方,使用總合包裝內的「루벨라이트」(無法在交易所使用)。",
-   "details": [
-    "루벨라이트 效果:全能力值 +22、最大體力 +180(選擇組件效果)。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "daum-showcase"
-   ],
-   "ko": "스타프리즘S / 루벨라이트",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "g14",
-   "cat": "growth",
-   "title": "煉金選單提示與性能注入顯示",
-   "summary": "性能注入時自動標出能力提升最多的裝備;煉金各選單依條件亮紅點(性能注入、寶石晉升、異種寶石合成、原石轉換、符文晉升)。",
-   "details": [
-    "條件例:寶石晉升需稀有以下寶石可進行 10 次以上;原石轉換需持有 100 個以上;符文晉升需同稀有度可晉升 5 次以上。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363"
-   ],
-   "ko": "연금술 알림",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "g15",
-   "cat": "growth",
-   "title": "暗黑術士專用/新增成長相關預告(未全部實裝)",
-   "summary": "展示會預告:神話符文 11 月加入「超越刻印」、聖騎士專用等級與神器、「共用保管箱」方便角色間搬材料,時程為「準備好再公布」。",
-   "details": [
-    "超越刻印已於 11/13 實裝;聖騎士等級依粉絲 Wiki 於 2026-02-12 加入;共用保管箱上線日未確認。"
-   ],
-   "date": "2025-09-19",
-   "sources": [
-    "daum-showcase",
-    "nph-s0s1"
-   ],
-   "ko": null,
-   "unconfirmed": true,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "b1",
-   "cat": "balance",
-   "title": "共通:新增「破防延長(브레이크 익스텐드)」",
-   "summary": "新增針對被破防(브레이크)目標延長破防時間的技能,共 6 種破防類型:擊飛、暈眩、精神、魅惑、冰凍、石化。每個角色對同一目標只能套用一次,多人同時套用效果遞減。",
-   "details": [
-    "戰士「퀘이크」、冰結術士「아이시클 섀클」即為此類技能。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "inven-6359"
-   ],
-   "ko": "브레이크 익스텐드",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "b2",
-   "cat": "balance",
-   "title": "戰士系(전사/대검전사/검술사)",
-   "summary": "戰士新增跳躍壓制技「퀘이크」(對破防目標延長破防並增傷);「전장의 함성」增傷持續 8→25 秒。大劍戰士肩擊與跺腳冷卻 12→9 秒。劍術師多項技能傷害大幅上修(如강철쐐기 +44%、낙화 +37.5%),但「집중」暴擊傷害 50%→30%。",
-   "details": [
-    "「복수심」持續 10→15 秒。",
-    "「낙화」破防傷害 +1 格並新增集中 30 回復。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6359"
-   ],
-   "ko": "전사 계열",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "b3",
-   "cat": "balance",
-   "title": "弓手系(궁수/석궁사수/장궁병)",
-   "summary": "弓手新增被動「약점 관통」(25% 機率最終傷害 +20%),「다발 사격」改為命中 20 次後可用,並調整為學習等級 30;「바람결」併入「날렵한 발걸음」(移速 25%)。弩手「헬 파이어」傷害 +50%/+75%;長弓兵「예리한 화살」流血 +100%。",
-   "details": [
-    "「호크 샷」標記的受傷增加效果移除,改為使標記期間技能傷害適用「弱點貫穿」效果。",
-    "弩手「퀵 어택」改為提升技能使用速度。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6359"
-   ],
-   "ko": "궁수 계열",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "b4",
-   "cat": "balance",
-   "title": "法師系(마법사/화염술사/빙결술사/전격술사)",
-   "summary": "法師「라이트닝」傷害 -22%、感電 -25%、必殺氣量 -30%;冰結術士新增「아이시클 섀클」,多個技能增傷(프리징 필드 +53.8% 等)但「사무치는 냉기」傷害 -53.4%;雷電術士「낙뢰」-10%,「과충전」每層增傷 10%→9%。",
-   "details": [
-    "火焰術士:「파이어스톰」搭配飾品符文傷害 +53.8%。",
-    "雷電術士:「초월」期間不再累積過充層數。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6359"
-   ],
-   "ko": "마법사 계열",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "b5",
-   "cat": "balance",
-   "title": "治療系(힐러/사제/수도사)",
-   "summary": "힐러「라이프 링크」搭配「서약」符文持續傷害 +500%;사제「성전」每點神聖力增傷 1%→0.8%,「켈틱 크로스」復活效果 10→20 秒;수도사「화신」搭配「광휘」啟動傷害 +90.9%。",
-   "details": [
-    "修正:戰鬥中為連結隊友而移動導致戰鬥停止的現象。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6359"
-   ],
-   "ko": "힐러 계열",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "b6",
-   "cat": "balance",
-   "title": "吟遊系(음유시인/악사/댄서)",
-   "summary": "음유시인「용맹의 찬가」演奏技能增傷 30%→15%,新增「裝死」狀態受傷 -40%;댄서「템포」改為最終傷害、「피날레」傷害 +100%,並新增持有「공연의 열기」時技能速度 +10%。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6359"
-   ],
-   "ko": "음유시인 계열",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "b7",
-   "cat": "balance",
-   "title": "盜賊系(도적/듀얼 블레이드)",
-   "summary": "盜賊系多項連擊技傷害大幅上修(블리츠 러시 +100%、차징 피스트 +150%、스크루 어퍼/스러스트 킥 +50%、버스트 펀치 +30% 並擴大射程與範圍),連擊/combo 發動限制時間 5→10 秒;듀얼 블레이드「파이널 히트」+50%。",
-   "details": [
-    "原文未標示各技能所屬的小職業(格鬥家等),此處依「盜賊系」總稱整理。",
-    "「응급처치」回復量 15%→20% 攻擊力。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6359"
-   ],
-   "ko": "도적 계열",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "b8",
-   "cat": "balance",
-   "title": "12/18 與 10/16 的後續平衡調整",
-   "summary": "10/16 與 12/18 更新分別有職業修正與符文調整(如大劍戰士範圍與冷卻、弩手/長弓兵調整、雷電術士過充抗破防)。內容屬 S1 後續更新,詳見「後續更新」。",
-   "details": [],
-   "date": "2025-12-18",
-   "sources": [
-    "inven-6751",
-    "inven-7233"
-   ],
-   "ko": null,
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "i1",
-   "cat": "items",
-   "title": "材料道具重量減輕",
-   "summary": "魔力石、結晶等材料道具重量多從 0.1 降至 0.01,改善背包負重問題。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363"
-   ],
-   "ko": "재료 아이템 무게 개선",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "i2",
-   "cat": "items",
-   "title": "時裝套裝效果上調",
-   "summary": "時裝裝備套裝效果提升:3 件套全能力值 +20→+30、4/5 件套攻擊與防禦 +35→+60;另一稀有度 3 件套 +90→+155、4/5 件套 +175→+310。",
-   "details": [
-    "原表格的稀有度欄位遺失,第一組稀有度未確認;粉絲 Wiki 記載傳說套裝為 +90→+155、+175→+310。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "nph-s0s1"
-   ],
-   "ko": "패션 장비 세트 효과 상향",
-   "unconfirmed": false,
-   "tags": [],
-   "table": {
-    "head": [
-     "套裝件數",
-     "變更前",
-     "變更後",
-     "稀有度"
-    ],
-    "rows": [
-     [
-      "3 件",
-      "全能力值 +20",
-      "全能力值 +30",
-      "未確認"
-     ],
-     [
-      "4、5 件",
-      "攻擊 +35/防禦 +35",
-      "攻擊 +60/防禦 +60",
-      "未確認"
-     ],
-     [
-      "3 件",
-      "全能力值 +90",
-      "全能力值 +155",
-      "傳說(粉絲 Wiki)"
-     ],
-     [
-      "4、5 件",
-      "攻擊 +175/防禦 +175",
-      "攻擊 +310/防禦 +310",
-      "傳說(粉絲 Wiki)"
-     ]
-    ]
-   },
-   "note": null
-  },
-  {
-   "id": "i3",
-   "cat": "items",
-   "title": "60 級升級獎勵卡效果變更",
-   "summary": "「파죽지세」改為破防成功後 5 秒內暴擊率 +10%(冷卻 1 分鐘);「불굴의 의지」改為被破防後 10 秒內受到傷害 -20%、追加打擊機率 +10%(冷卻 1 分鐘)。",
-   "details": [
-    "舊效果:破防後下一擊必定暴擊;被破防後起身快 30%。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "nph-s0s1"
-   ],
-   "ko": "60레벨 레벨업 보너스 카드",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "l1",
-   "cat": "life",
-   "title": "生活技能擴張與新打工",
-   "summary": "生活技能等級上限擴張,並新增打工(兼職)內容。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363"
-   ],
-   "ko": "생활 스킬 레벨 확장 / 신규 아르바이트",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "l2",
-   "cat": "life",
-   "title": "新採集物:「黃金」系列",
-   "summary": "主要採集物追加黃金版道具,可半無限採集。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "daum-showcase"
-   ],
-   "ko": "황금 채집물",
-   "unconfirmed": false,
-   "tags": [],
-   "table": {
-    "head": [
-     "新道具",
-     "採集對象"
-    ],
-    "rows": [
-     [
-      "黃金蘋果",
-      "蘋果樹"
-     ],
-     [
-      "黃金牛奶",
-      "乳牛"
-     ],
-     [
-      "黃金四葉幸運草",
-      "水、水井"
-     ],
-     [
-      "黃金苔蘚",
-      "藥草採集對象"
-     ],
-     [
-      "黃金碎屑",
-      "挖礦對象"
-     ],
-     [
-      "黃金莖",
-      "收割"
-     ],
-     [
-      "黃金樹枝",
-      "茶樹、雷擊樹"
-     ]
-    ]
-   },
-   "note": null
-  },
-  {
-   "id": "l3",
-   "cat": "life",
-   "title": "加工設施最高等級擴至 5",
-   "summary": "加工設施可升至 Lv5,新增製作物;生活力 10,000 可買 Lv4 升級材料、13,000 可買 Lv5 材料。製作台最高等級也同步擴張。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "daum-showcase"
-   ],
-   "ko": "가공 시설 최대 레벨 확장",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "l4",
-   "cat": "life",
-   "title": "新樂器「큰북」(大鼓)",
-   "summary": "新增樂器大鼓,活動名稱「북을 울려라」。",
-   "details": [
-    "中文名稱為直譯,未確認台服用詞。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363"
-   ],
-   "ko": "큰북",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "l5",
-   "cat": "life",
-   "title": "公會船階段性遊樂設施",
-   "summary": "公會船 1 階新增「稻草人船員」,2 階新增「海盜桶遊戲(해적통 게임)」。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "daum-showcase"
-   ],
-   "ko": "길드 함선 / 해적통 게임",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "l6",
-   "cat": "life",
-   "title": "快速聊天(퀵 채팅)與史泰拉圖鑑裝飾",
-   "summary": "新增快速聊天,可在加入隊伍、營火吃料理、團隊副本結束後等情境使用;「스텔라그램」新增裝飾。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363"
-   ],
-   "ko": "퀵 채팅 / 스텔라그램",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "l7",
-   "cat": "life",
-   "title": "黑洞與不祥召喚結界改為週制",
-   "summary": "黑洞每週 14 次、不祥召喚結界每週 7 次,可集中一次打完;每週一 06:00 重置。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-6363",
-    "daum-showcase"
-   ],
-   "ko": "검은 구멍 / 불길한 소환의 결계",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "l8",
-   "cat": "life",
-   "title": "稱號外觀與效果分離;成就條件放寬",
-   "summary": "可分別設定顯示的稱號與享有效果的稱號;成就「가능성의 결실」達成條件放寬;幻想生活挑戰(판타지 라이프 챌린지)擴充與改善。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "daum-showcase"
-   ],
-   "ko": "타이틀 외관/효과 분리",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "l9",
-   "cat": "life",
-   "title": "成長指南與角色選擇畫面顯示",
-   "summary": "9/25 起可透過成長指南查看各角色成長狀況,角色選擇畫面可看到銀幣與貢品持有量(導演 Q&A)。共用保管箱方便搬材料屬預告項目。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "daum-showcase"
-   ],
-   "ko": "성장 가이드 / 캐릭터 선택창",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "l10",
-   "cat": "life",
-   "title": "其他預告:私人頻道、結婚、拍照等(未必同日實裝)",
-   "summary": "展示會預告 10 月底的「私人頻道(비공개 채널)」功能、雙色頭髮與時裝預設擴張、史泰拉圓頂新主題、萬聖節活動小遊戲、排名系統。結婚系統導演表示在準備但需要時間。",
-   "details": [
-    "多數預告項目實際實裝日期未逐一確認。"
-   ],
-   "date": "2025-09-19",
-   "sources": [
-    "daum-showcase"
-   ],
-   "ko": null,
-   "unconfirmed": true,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "e1",
-   "cat": "events",
-   "title": "艾琳燃燒挑戰(에린 버닝 챌린지)",
-   "summary": "新手成長活動:Lv25~55 依階段發獎;Lv60 以上的「燃燒挑戰 MAX」到 Lv85 每達成一個任務給獎,獎品含 ★6 傳說防具符文選擇箱、附魔卷軸隨機箱(武器)、藍月之印隨機箱(防具)等。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "mhn-464028",
-    "zdnet"
-   ],
-   "ko": "에린 버닝 챌린지",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "e2",
-   "cat": "events",
-   "title": "集合吧!腳掌印章 與 14 天出席活動",
-   "summary": "遊玩取得「奇怪的腳掌印章」可兌換多種道具;累計出席 14 天可得「轉生石(환생석)」。兩者活動期間至 2025-10-16。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "mhn-464028",
-    "inven-webzine"
-   ],
-   "ko": "발바닥 스탬프 / 14일 출석",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "e3",
-   "cat": "events",
-   "title": "롤롤 優惠券(已過期)",
-   "summary": "官方發放感謝禮券,輸入序號可得:★6 +12 刻印強化券 ×1、★6 傳說武器符文選擇箱 ×1、星稜鏡 ×1、符文重設稜鏡 ×10、寶石技能精製器 ×10、100 萬金幣。有效期至 2025-11-26(目前已過期)。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "mhn-464028",
-    "zdnet"
-   ],
-   "ko": "롤롤 쿠폰",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "e4",
-   "cat": "events",
-   "title": "冒險家通行證換期",
-   "summary": "9/25 維護後舊通行證結束、新一期開始。已達成但未領取的免費/高級方案獎勵會寄到角色信箱;未達成的階段維護後無法再達成或領取;期滿後高級票券消失,高級方案未領獎勵不會寄送。",
-   "details": [
-    "9/25 維護補償內容在轉載文中為圖片,本次未能取得具體品項(未確認)。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "dc-enban"
-   ],
-   "ko": "모험가 패스",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "e5",
-   "cat": "events",
-   "title": "暗黑術士上市活動與萬聖節",
-   "summary": "暗黑術士職業成長加速(~11/13)、7 日出席活動、「반가움의 발바닥 스탬프」(至 10/30)、萬聖節捉老鼠小遊戲(10/30 起)、登入即送煉金觸媒等(至 10/19)等。",
-   "details": [],
-   "date": "2025-10-16",
-   "sources": [
-    "newspim"
-   ],
-   "ko": "암흑술사 육성 이벤트 / 할로윈",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "f1",
-   "cat": "fixes",
-   "title": "9/25 預定修正的確認中現象",
-   "summary": "官方「9 月確認中現象」公告列出:14 歲以上男性角色臉型導致髮帶陷進臉部(9/25 修正預定);治療師開啟輔助模式自動連結時為連結隊友移動而停止戰鬥(9/25 修正預定);採集副本蘆筍任務卷軸 0 時補貨改為 06:00(未標日期)。",
-   "details": [
-    "另有「솔리드 엠버 롱부츠」穿搭顯示順序問題,未標示修正日期。"
-   ],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-5703"
-   ],
-   "ko": "확인 중인 현상",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "f2",
-   "cat": "fixes",
-   "title": "10/2 臨時維護修正(16:45~20:00)",
-   "summary": "修正項目包含:啟動入門包時遊戲閉退;公會船納品完成時間不顯示;巴里深淵「부활의 신단」入門難度 Boss 擲槍時閉退、Boss 消失無法通關、擲槍機制異常;任務「또 다른 심연으로」中 카이/리시타 無法擊倒。",
-   "details": [
-    "補償:50,000 金幣、小銀幣箱 ×1、解咒藥水 ×3、不死粉 ×2、聖水 ×2(領取至 10/3)。",
-    "Inven 發文者稱臨時維護前有開骰子閉退與無限讀取的現象(社群回報)。"
-   ],
-   "date": "2025-10-02",
-   "sources": [
-    "inven-6614"
-   ],
-   "ko": "임시점검",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "f3",
-   "cat": "fixes",
-   "title": "導演公開道歉:頻繁維護與錯誤",
-   "summary": "導演在展示會 Q&A 為更新後頻繁維護致歉,表示需要在測試與快速回應間取捨;已從 Nexon 取得更多 QA 支援並增加開發人力,並自 9/25 設立「確認中現象」公布欄。",
-   "details": [],
-   "date": "2025-09-19",
-   "sources": [
-    "daum-showcase"
-   ],
-   "ko": "버그 안내 개선",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "f4",
-   "cat": "fixes",
-   "title": "9/25 後完整已知問題清單:未確認",
-   "summary": "我們只找到 9/25 前已預告的修正項目與 10/2 臨時維護修正。9/25 上線後的完整確認中現象清單(官網公布欄)本次未能取得。",
-   "details": [],
-   "date": "2025-09-25",
-   "sources": [
-    "inven-5703",
-    "inven-6614"
-   ],
-   "ko": null,
-   "unconfirmed": true,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "u1",
-   "cat": "followup",
-   "title": "10/02 巴里深淵開放",
-   "summary": "巴里深淵於 10/2 06:00 開放,馬斯深淵結束。需 Lv85 與任務;戰力 20,000 / 30,000。",
-   "details": [
-    "10/2 同日臨時維護(見修正)。"
-   ],
-   "date": "2025-10-02",
-   "sources": [
-    "inven-6363",
-    "inven-6614",
-    "nph-s0s1"
-   ],
-   "ko": null,
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "u2",
-   "cat": "followup",
-   "title": "10/16 新職業:暗黑術士(암흑술사)",
-   "summary": "治療系新轉職職業,使用儀式匕首。技能使用累積「蠶食(잠식)」,超過界限時全技能強化但體力持續下降;必殺技「어둠」。10/16 更新同時有各職業修正、伊門瑪哈偵察打工、暗黑術士符文 8 種與符文語 2 種等。",
-   "details": [
-    "粉絲 Wiki 指出暗黑術士實際定位為輸出,出場後有多次調整,至 2026-08-13 有較大改版。"
-   ],
-   "date": "2025-10-16",
-   "sources": [
-    "inven-6751",
-    "newspim",
-    "nph-darkmage"
-   ],
-   "ko": "암흑술사",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "u3",
-   "cat": "followup",
-   "title": "10/20 巴里深淵「非常困難」開放",
-   "summary": "「非常困難」(戰力 35,000)於 10/20 06:00 開放,需「困難」難度時間攻擊成功。",
-   "details": [],
-   "date": "2025-10-20",
-   "sources": [
-    "inven-6751"
-   ],
-   "ko": "바리 어비스 매우 어려움",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "u4",
-   "cat": "followup",
-   "title": "11/13 塔巴爾塔斯團隊副本、超越刻印、排名",
-   "summary": "塔巴爾塔斯(타바르타스)團隊副本先開入門難度,12 月加困難;同日加入新成長系統「超越刻印(초월 각인)」與遊戲內排名系統。官方說明:11 月底預定有魔神祭壇、週末綠色菜園、背包/保管箱搜尋功能。",
-   "details": [
-    "入場戰力 38,000(入門,粉絲 Wiki);巴里地獄 1~10 難度同日加入(粉絲 Wiki)。",
-    "超越刻印可把 ★8 傳說強化為傳說+/傳說++(台服公告抄錄)。"
-   ],
-   "date": "2025-11-13",
-   "sources": [
-    "inven-6948",
-    "gameple",
-    "nph-s0s1",
-    "bahamut-3374"
-   ],
-   "ko": "타바르타스 레이드 / 초월 각인",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "u5",
-   "cat": "followup",
-   "title": "12/18 主線第 4 章與 My Home",
-   "summary": "新主線「여신강림 4장: 여신의 그림자」(約 9 月更新 3 個月後);住宅系統「My Home(마이홈)」開放,每伺服器一間,可自訂裝飾、有裝飾分數;另新增巴里深淵第 4 區「오염된 폐기장」、巴里 1 礦區深層副本、新符文與寶石 20 種上位寶石、職業與符文平衡調整;與三麗鷗合作。",
-   "details": [
-    "符文調整例:「영원」改為技能與普攻傷害 +15%;「흩날리는 검」覺醒時攻擊 55/60/60%。",
-    "大劍戰士:範圍擴大、「가르기」冷卻 4→3.5 秒、「바람 가르기」無防備命中時(或對「심장 찌르기」目標 35% 機率)可不需戰鬥節奏直接以最大蓄力再次使用。"
-   ],
-   "date": "2025-12-18",
-   "sources": [
-    "tgdaily",
-    "inven-7233",
-    "official-update-3311104"
-   ],
-   "ko": "여신강림 4장 / 마이홈",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "u6",
-   "cat": "followup",
-   "title": "2026-01-15 外傳團隊副本 에이렐",
-   "summary": "外傳團隊副本「에이렐(Airel)」與巴里地獄 11~15 難度加入;與聖騎士神器、光之痕跡(聖騎士等級材料)相關(粉絲 Wiki,官方原文未讀取)。",
-   "details": [
-    "「艾芮兒」為台服公告抄錄中的對應用詞,是否指同一 Boss 為推定。"
-   ],
-   "date": "2026-01-15",
-   "sources": [
-    "nph-s0s1",
-    "bahamut-3374"
-   ],
-   "ko": null,
-   "unconfirmed": true,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "u7",
-   "cat": "followup",
-   "title": "2026-02-12 聖騎士等級與塔巴爾塔斯非常困難",
-   "summary": "聖騎士等級(最高 10)新增,以光之痕跡提升;塔巴爾塔斯加入非常困難難度(粉絲 Wiki)。",
-   "details": [],
-   "date": "2026-02-12",
-   "sources": [
-    "nph-s0s1"
-   ],
-   "ko": null,
-   "unconfirmed": true,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "u8",
-   "cat": "followup",
-   "title": "2026-03-26 白魅魔非常困難",
-   "summary": "白魅魔(화이트 서큐버스)團隊副本新增非常困難難度(粉絲 Wiki)。",
-   "details": [],
-   "date": "2026-03-26",
-   "sources": [
-    "nph-s0s1",
-    "bahamut-3374"
-   ],
-   "ko": null,
-   "unconfirmed": true,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "u9",
-   "cat": "followup",
-   "title": "2026-04-23 新職業:騎士(기사)與寶石標籤更改",
-   "summary": "新增職業「騎士」與寶石技能標籤更改功能(粉絲 Wiki)。",
-   "details": [],
-   "date": "2026-04-23",
-   "sources": [
-    "nph-s0s1"
-   ],
-   "ko": null,
-   "unconfirmed": true,
-   "tags": [],
-   "table": null,
-   "note": null
-  },
-  {
-   "id": "u10",
-   "cat": "followup",
-   "title": "2026-06-25 S1 結束、S2「빛과 어둠」開始",
-   "summary": "S2 於 2026-06-25 上線:等級上限 100、保底系統、AI 同伴、新團隊副本「카브락」(7/16)等;玻璃吉布寧於當日、塔巴爾塔斯於 7/20 結束。",
-   "details": [],
-   "date": "2026-06-25",
-   "sources": [
-    "pointdaily",
-    "nph-season"
-   ],
-   "ko": "시즌2 빛과 어둠",
-   "unconfirmed": false,
-   "tags": [],
-   "table": null,
-   "note": null
+   "tab": "rune",
+   "name": "무한",
+   "slot": "武器",
+   "type": "神話",
+   "grade": "★8 神話",
+   "effect": "普攻時所有技能冷卻 -9%;攻擊力 +20%;使用技能時 5 秒內攻速 +12%。",
+   "obtain": "僅能直接掉落(不可升級取得),主要來源為「미스틱 던전」(需미스틱 던전 차원 열쇠),深層地城/獵場亦有低機率。",
+   "src": [
+    "inv_rune",
+    "inv_patch",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-0"
+  },
+  {
+   "tab": "rune",
+   "name": "메아리치는 진노",
+   "slot": "武器",
+   "type": "神話",
+   "grade": "★8 神話",
+   "effect": "連打命中時對前方大範圍造成 攻擊力×110% 傷害+攻擊力×35% 持續傷害:冰結;強打命中時造成 攻擊力×110% 傷害+攻擊力×35% 持續傷害:火傷;攻擊力 +5%,裝備 +10/+15 各再 +3%(各冷卻 8 秒)。",
+   "obtain": "僅能直接掉落(不可升級取得),主要來源為「미스틱 던전」(需미스틱 던전 차원 열쇠),深層地城/獵場亦有低機率。",
+   "src": [
+    "inv_rune",
+    "inv_patch",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-1"
+  },
+  {
+   "tab": "rune",
+   "name": "흰 까마귀",
+   "slot": "武器",
+   "type": "神話",
+   "grade": "★8 神話",
+   "effect": "攻速、移速、技能使用速度、詠唱/蓄力速度、冷卻恢復速度各 +10%;裝備 +10 時對敵傷害 +7%,+15 時攻擊力 +7%。",
+   "obtain": "僅能直接掉落(不可升級取得),主要來源為「미스틱 던전」(需미스틱 던전 차원 열쇠),深層地城/獵場亦有低機率。",
+   "src": [
+    "inv_rune",
+    "inv_patch",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-2"
+  },
+  {
+   "tab": "rune",
+   "name": "만 갈래 물길",
+   "slot": "武器",
+   "type": "神話",
+   "grade": "★8 神話",
+   "effect": "攻擊力 +15%;每有一個職業達到 Lv50,攻擊力再 +1%(最多 20 層,全職業可用,以角色已達成的職業等級計)。",
+   "obtain": "僅能直接掉落(不可升級取得),主要來源為「미스틱 던전」(需미스틱 던전 차원 열쇠),深層地城/獵場亦有低機率。",
+   "src": [
+    "inv_rune",
+    "inv_patch",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-3"
+  },
+  {
+   "tab": "rune",
+   "name": "영웅",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力、連打、強打、連擊(Combo)、技能、暴擊、多段(Multi-hit)傷害各 +4.3%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-4"
+  },
+  {
+   "tab": "rune",
+   "name": "종언+",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "累積:與自己交戰的敵人被擊殺時,攻擊力 +2%/20 秒(最多 10 層,各自計時);攻擊力 +24%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-5"
+  },
+  {
+   "tab": "rune",
+   "name": "끝없는 순환",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "蓄積:治療隊友 20 次後,下次攻擊於目標處展開魔法陣,9m 內敵人每 0.5 秒受 攻擊力×21% 暗黑傷害(4.5 秒);攻擊敵人 20 次後,下次治療於目標處展開魔法陣,9m 內隊友每 0.5 秒回復 攻擊力×0.5%(4.5 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-6"
+  },
+  {
+   "tab": "rune",
+   "name": "마지막 자비",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力 +20%;攻擊剩餘 HP 50% 以下的敵人時,10 秒內攻擊力再 +20%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-7"
+  },
+  {
+   "tab": "rune",
+   "name": "무수한 궤적",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力 +10%、普攻速度 +30%、普攻追加打擊率 +30%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-8"
+  },
+  {
+   "tab": "rune",
+   "name": "검무+",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "累積:每次命中 10 秒內攻擊力 +2%、暴擊率 +1%(最多 10 層,各自計時)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-9"
+  },
+  {
+   "tab": "rune",
+   "name": "파괴자+",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力 +18%,無防備傷害 +48%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-10"
+  },
+  {
+   "tab": "rune",
+   "name": "물결치는 날",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "使用技能後,下一次普攻命中額外造成 攻擊力×152% 傷害,且下一次普攻速度 +10%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-11"
+  },
+  {
+   "tab": "rune",
+   "name": "옛 마법사",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "冷卻恢復速度 +29%。缺陷:對敵傷害 -10%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-12"
+  },
+  {
+   "tab": "rune",
+   "name": "서리바람+",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力 +20%,詠唱/蓄力速度 +25%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-13"
+  },
+  {
+   "tab": "rune",
+   "name": "망각+",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力 +19%;普攻命中時所有技能冷卻 -9%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-14"
+  },
+  {
+   "tab": "rune",
+   "name": "은둔자+",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力 +33%。缺陷:冷卻恢復速度 -9%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-15"
+  },
+  {
+   "tab": "rune",
+   "name": "투사+",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "對敵傷害 +33%。缺陷:多段傷害 -10%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-16"
+  },
+  {
+   "tab": "rune",
+   "name": "밤+",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力 +20%;命中時造成 攻擊力×356% 持續傷害:精神(冷卻 10 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-17"
+  },
+  {
+   "tab": "rune",
+   "name": "야수+",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "對敵傷害 +20%;命中時造成 攻擊力×356% 持續傷害:出血(冷卻 10 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-18"
+  },
+  {
+   "tab": "rune",
+   "name": "집행자",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "治療量 +20%、對敵傷害 +10%;命中時造成 攻擊力×533% 持續傷害:神聖(冷卻 10 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-19"
+  },
+  {
+   "tab": "rune",
+   "name": "공포",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "暴擊傷害 +18%;命中時造成 攻擊力×356% 持續傷害:暗黑(冷卻 10 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-20"
+  },
+  {
+   "tab": "rune",
+   "name": "독사+",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "連打傷害 +20%;命中時造成 攻擊力×356% 持續傷害:中毒(冷卻 10 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-21"
+  },
+  {
+   "tab": "rune",
+   "name": "뇌명",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "強打傷害 +20%;命中時造成 攻擊力×356% 持續傷害:感電(冷卻 10 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-22"
+  },
+  {
+   "tab": "rune",
+   "name": "결정",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "追加打擊率 +18%;命中時造成 攻擊力×356% 持續傷害:冰結(冷卻 10 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-23"
+  },
+  {
+   "tab": "rune",
+   "name": "불길",
+   "slot": "武器",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "暴擊率 +18%;命中時造成 攻擊力×356% 持續傷害:火傷(冷卻 10 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-24"
+  },
+  {
+   "tab": "rune",
+   "name": "쏟아지는 별",
+   "slot": "防具",
+   "type": "神話",
+   "grade": "★8 神話",
+   "effect": "戰鬥中每 15 秒以閃光打擊周圍 15m 內隨機敵人,造成 攻擊力×315% 傷害,並對其周圍 2m 造成 攻擊力×45%;使用終極技時改為打擊周圍 15m 內所有敵人。",
+   "obtain": "僅能直接掉落(不可升級取得),主要來源為「미스틱 던전」(需미스틱 던전 차원 열쇠),深層地城/獵場亦有低機率。",
+   "src": [
+    "inv_rune",
+    "inv_patch"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-25"
+  },
+  {
+   "tab": "rune",
+   "name": "영원",
+   "slot": "防具",
+   "type": "神話",
+   "grade": "★8 神話",
+   "effect": "移除所有「缺陷」效果;攻擊力 +10%。",
+   "obtain": "僅能直接掉落(不可升級取得),主要來源為「미스틱 던전」(需미스틱 던전 차원 열쇠),深層地城/獵場亦有低機率。",
+   "src": [
+    "inv_rune",
+    "inv_patch"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-26"
+  },
+  {
+   "tab": "rune",
+   "name": "이름 없는 혼돈",
+   "slot": "防具",
+   "type": "神話",
+   "grade": "★8 神話",
+   "effect": "戰鬥中每 5 秒獲得 5 秒攻擊力 +10%~30%;裝備 +15 時上限改為 40%。",
+   "obtain": "僅能直接掉落(不可升級取得),主要來源為「미스틱 던전」(需미스틱 던전 차원 열쇠),深層地城/獵場亦有低機率。",
+   "src": [
+    "inv_rune",
+    "inv_patch"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-27"
+  },
+  {
+   "tab": "rune",
+   "name": "세상을 삼키는 악의",
+   "slot": "防具",
+   "type": "神話",
+   "grade": "★8 神話",
+   "effect": "對持有元素持續傷害的敵人傷害 +16%,無防備傷害 +16%;裝備 +10/+15 各再 +3% 對敵傷害。",
+   "obtain": "僅能直接掉落(不可升級取得),主要來源為「미스틱 던전」(需미스틱 던전 차원 열쇠),深層地城/獵場亦有低機率。",
+   "src": [
+    "inv_rune",
+    "inv_patch"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-28"
+  },
+  {
+   "tab": "rune",
+   "name": "바스러지는 빛",
+   "slot": "防具",
+   "type": "神話",
+   "grade": "★8 神話",
+   "effect": "每次使用技能 8 秒內攻擊力 +5.5%(最多 5 層,各自計時);裝備 +15 時 50% 機率額外疊一層。",
+   "obtain": "僅能直接掉落(不可升級取得),主要來源為「미스틱 던전」(需미스틱 던전 차원 열쇠),深層地城/獵場亦有低機率。",
+   "src": [
+    "inv_rune",
+    "inv_patch"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-29"
+  },
+  {
+   "tab": "rune",
+   "name": "그림자로 엮은 회랑",
+   "slot": "防具",
+   "type": "神話",
+   "grade": "★8 神話",
+   "effect": "戰鬥中分別每 2/3/4 秒發射魔力鎖鏈,對前方造成 攻擊力×25% 傷害;裝備 +15 時追加每 5 秒一道。",
+   "obtain": "僅能直接掉落(不可升級取得),主要來源為「미스틱 던전」(需미스틱 던전 차원 열쇠),深層地城/獵場亦有低機率。",
+   "src": [
+    "inv_rune",
+    "inv_patch"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-30"
+  },
+  {
+   "tab": "rune",
+   "name": "검게 물든 후광",
+   "slot": "防具",
+   "type": "神話",
+   "grade": "★8 神話",
+   "effect": "受到傷害 +15%、對敵傷害 +15%;治療隊友或使用藥水後 15 秒內受傷增加無效;裝備 +10/+15 各再 +6% 對敵傷害。",
+   "obtain": "僅能直接掉落(不可升級取得),主要來源為「미스틱 던전」(需미스틱 던전 차원 열쇠),深層地城/獵場亦有低機率。",
+   "src": [
+    "inv_rune",
+    "inv_patch"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-31"
+  },
+  {
+   "tab": "rune",
+   "name": "닫힌 운명",
+   "slot": "防具",
+   "type": "神話",
+   "grade": "★8 神話",
+   "effect": "命中時生成結界,對目標與周圍造成 攻擊力×68% 傷害並附加「防具破壞」(受傷 +10%/10 秒);結界依 1→2→4 層循環(冷卻 5 秒,防具破壞不疊加)。",
+   "obtain": "僅能直接掉落(不可升級取得),主要來源為「미스틱 던전」(需미스틱 던전 차원 열쇠),深層地城/獵場亦有低機率。",
+   "src": [
+    "inv_rune",
+    "inv_patch"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-32"
+  },
+  {
+   "tab": "rune",
+   "name": "잊힌 성소",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "蓄積:使用技能或普攻 60 次後,以火/雷/冰之力包覆自身,5 秒內每 0.1 秒向周圍 2.5m 射出元素箭(1.5m 範圍,攻擊力×15%)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-33"
+  },
+  {
+   "tab": "rune",
+   "name": "다가오는 죽음",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "向敵人射出緩慢飛行的暗黑球,依飛行距離造成最少 攻擊力×117.5%、最遠 18m 時 攻擊力×254% 傷害(冷卻 10 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-34"
+  },
+  {
+   "tab": "rune",
+   "name": "원소 조화",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "命中時向前方 10m 內敵人發射三屬性投射物,各造成 攻擊力×42% 火焰/冰冷/雷電傷害(冷卻 5 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-35"
+  },
+  {
+   "tab": "rune",
+   "name": "약탈자",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "追加打擊命中時回復 攻擊力×2.4% HP(冷卻 1 秒);追加打擊率 +10%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-36"
+  },
+  {
+   "tab": "rune",
+   "name": "싸움꾼",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "周圍 6m 內敵人越多,對敵傷害 +12%~16%、受傷 -8%~12%(3 名敵人時最大)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-37"
+  },
+  {
+   "tab": "rune",
+   "name": "불사",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "對敵傷害 +18%;抵擋 1 次致命攻擊並大量回血,之後 3 秒受傷 -80%(與同類效果共用冷卻,180 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-38"
+  },
+  {
+   "tab": "rune",
+   "name": "에메랄드 숲",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "蓄積類效果累積次數時額外 +1 次;對敵傷害 +10%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-39"
+  },
+  {
+   "tab": "rune",
+   "name": "나무 사슴",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "蓄積:追加打擊命中 6 次後,下次命中造成 攻擊力×56% 傷害,且攻擊力 +12%/10 秒(冷卻 4 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-40"
+  },
+  {
+   "tab": "rune",
+   "name": "수정 꽃잎",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "蓄積:暴擊命中 6 次後,下次命中造成 攻擊力×45% 傷害,且攻擊力 +12%/10 秒(冷卻 3 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-41"
+  },
+  {
+   "tab": "rune",
+   "name": "요정 무리",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "蓄積:使用技能 7 次後,所有技能冷卻 -2.1 秒(冷卻 3 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-42"
+  },
+  {
+   "tab": "rune",
+   "name": "어두운 징조",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "累積:使用終極技時,直到戰鬥結束攻擊力、暴擊率、對敵傷害各 +0.6%(最多 30 層)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-43"
+  },
+  {
+   "tab": "rune",
+   "name": "푸른 거목",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "蓄積:使用技能 5 次後,直到戰鬥結束技能傷害 +2.2%(最多 10 層)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-44"
+  },
+  {
+   "tab": "rune",
+   "name": "쌍둥이 별",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "累積效果觸發時再額外觸發一次;詠唱/蓄力速度、技能使用速度 +7%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-45"
+  },
+  {
+   "tab": "rune",
+   "name": "분쇄",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力 +6%;無防備攻擊命中時 10 秒內對敵傷害 +28%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-46"
+  },
+  {
+   "tab": "rune",
+   "name": "집념",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "詠唱/蓄力速度 +25%、對敵傷害 +10%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-47"
+  },
+  {
+   "tab": "rune",
+   "name": "응징",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力 +12%;與自己交戰的敵人被擊殺時回復 攻擊力×24.5% HP。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-48"
+  },
+  {
+   "tab": "rune",
+   "name": "지휘관",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "強打/連打/無防備/暴擊/追加打擊時,8 秒內攻擊力 +4.5%(最多 5 層,各自計時)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-49"
+  },
+  {
+   "tab": "rune",
+   "name": "돌격대장",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "挑釁敵人時附加「防具破壞」(受傷 +10%/10 秒),自身攻擊力 +20%/15 秒。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-50"
+  },
+  {
+   "tab": "rune",
+   "name": "붕괴하는 별",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "每次命中疊 1 層,滿 3 層時消耗並造成 攻擊力×30% 傷害,自身攻擊力 +10%/10 秒(每個目標 3 秒一次)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-51"
+  },
+  {
+   "tab": "rune",
+   "name": "혼돈",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "目標每受到自己施加的火傷/冰結/感電/出血/中毒/暗黑/精神/神聖持續傷害時疊 1 層,滿 3 層消耗並造成 攻擊力×102% 傷害(每目標 4 秒一次)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-52"
+  },
+  {
+   "tab": "rune",
+   "name": "싹쓸바람",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "命中時將目標周圍 5m 敵人拉向中心 3 秒,每 0.5 秒造成 攻擊力×38% 傷害(冷卻 10 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-53"
+  },
+  {
+   "tab": "rune",
+   "name": "태양",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "每 3.5 秒對自身周圍 3m 敵人造成 攻擊力×89% 傷害。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-54"
+  },
+  {
+   "tab": "rune",
+   "name": "갈퀴발톱",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "破防(Break)技能傷害 +24%,破防傷害 +24%,無防備傷害 +24%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-55"
+  },
+  {
+   "tab": "rune",
+   "name": "고대 수호자",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力 +23%。缺陷:移動速度 -8%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-56"
+  },
+  {
+   "tab": "rune",
+   "name": "불안정한 힘",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "戰鬥開始時對敵傷害 +22%;被破防時效果消失,30 秒後重新啟動。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-57"
+  },
+  {
+   "tab": "rune",
+   "name": "성역",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "維持護盾類效果期間攻擊力 +17%;使用藥水或每 30 秒生成吸收 攻擊力×13.9% 傷害的護盾。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-58"
+  },
+  {
+   "tab": "rune",
+   "name": "섬세한 손놀림",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "連打傷害 +6%、攻擊力 +6%、追加打擊率 +4%;紋章「覺醒」啟動時 20 秒內本符文數值加倍。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-59"
+  },
+  {
+   "tab": "rune",
+   "name": "압도적인 힘",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "強打傷害 +6%、攻擊力 +6%、暴擊率 +4%;紋章「覺醒」啟動時 20 秒內本符文數值加倍。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-60"
+  },
+  {
+   "tab": "rune",
+   "name": "눈 먼 예언자",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "「覺醒」冷卻 -38 秒。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-61"
+  },
+  {
+   "tab": "rune",
+   "name": "새벽별",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "累積:每次使用技能 8 秒內冷卻恢復速度 +3%(最多 6 層,各自計時)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-62"
+  },
+  {
+   "tab": "rune",
+   "name": "집정관",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力 +23%。缺陷:技能使用速度與詠唱/蓄力速度 -8%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-63"
+  },
+  {
+   "tab": "rune",
+   "name": "파멸",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "使用終極技時 20 秒內攻擊力 +25%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-64"
+  },
+  {
+   "tab": "rune",
+   "name": "필사",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力 +10%;HP 降至 50% 以下時 20 秒內攻擊力再 +20%(冷卻 15 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-65"
+  },
+  {
+   "tab": "rune",
+   "name": "침묵하는 산",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "5 秒不移動時攻擊力 +22%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-66"
+  },
+  {
+   "tab": "rune",
+   "name": "근위병",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力 +23%。缺陷:冷卻恢復速度 -7%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-67"
+  },
+  {
+   "tab": "rune",
+   "name": "신전 기사",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力 +23%。缺陷:暴擊率 -8%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-68"
+  },
+  {
+   "tab": "rune",
+   "name": "땅울림",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力 +8%;戰鬥開始時攻擊力 +30%,每 3 秒遞減 2%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-69"
+  },
+  {
+   "tab": "rune",
+   "name": "저무는 달",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "累積:攻擊力與防禦力 +6%;戰鬥開始後每 30 秒再 +2%(最多 10 層)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-70"
+  },
+  {
+   "tab": "rune",
+   "name": "준비된 자",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "使用快捷欄道具後 15 秒內對敵傷害 +20%;快捷欄藥水與繃帶上限各 +2。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-71"
+  },
+  {
+   "tab": "rune",
+   "name": "신성한 칙령",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "治療隊友時 5 秒內攻擊力 +15%、治療量 +9%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-72"
+  },
+  {
+   "tab": "rune",
+   "name": "황폐",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "資源低於 50% 時對敵傷害 +12%、追加打擊率 +7%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-73"
+  },
+  {
+   "tab": "rune",
+   "name": "모래 폭풍",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "技能使用速度與攻速 +10%;無防備命中時 10 秒內再 +24%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-74"
+  },
+  {
+   "tab": "rune",
+   "name": "황금 들판",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "HP 75% 以上時攻擊力 +20%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-75"
+  },
+  {
+   "tab": "rune",
+   "name": "환영",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力 +18%;攻擊持有「精神」持續傷害的敵人時附加「防具破壞」(冷卻 3 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-76"
+  },
+  {
+   "tab": "rune",
+   "name": "절개",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊持有「出血」的敵人時 5 秒內攻擊力 +20%(冷卻 3 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-77"
+  },
+  {
+   "tab": "rune",
+   "name": "설산",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊持有「冰結」的敵人時 5 秒內追加打擊率 +16%(冷卻 3 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-78"
+  },
+  {
+   "tab": "rune",
+   "name": "들불",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊持有「火傷」的敵人時 5 秒內暴擊率 +14%(冷卻 3 秒)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-79"
+  },
+  {
+   "tab": "rune",
+   "name": "해결사",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻速 +30%,普攻追加打擊率 +30%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-80"
+  },
+  {
+   "tab": "rune",
+   "name": "무도가",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊力 +12%,終極技量表獲得量 +20%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-81"
+  },
+  {
+   "tab": "rune",
+   "name": "쇄도",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "使用技能時 25% 機率 5 秒內詠唱/蓄力速度與技能使用速度 +20%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-82"
+  },
+  {
+   "tab": "rune",
+   "name": "바위 감시자",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "蓄積:強打命中 7 次後 6 秒內攻擊力 +22%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-83"
+  },
+  {
+   "tab": "rune",
+   "name": "황혼",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "累積:每次命中 8 秒內對敵傷害 +1.4%(最多 16 層,各自計時)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-84"
+  },
+  {
+   "tab": "rune",
+   "name": "여명",
+   "slot": "防具",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "累積:每次使用技能 10 秒內攻擊力 +3.5%(最多 6 層,各自計時)。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-85"
+  },
+  {
+   "tab": "rune",
+   "name": "갈라진 땅",
+   "slot": "紋章",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊時 50% 機率覺醒:35 秒內追加打擊率 +30%,追加打擊命中後下次攻擊追加 先前打擊18% 的傷害(冷卻 90 秒)。常駐:追加打擊率 +12%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。 菁英紋章僅地城掉落(獵場不掉)。",
+   "src": [
+    "inv_rune",
+    "vortex",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-86"
+  },
+  {
+   "tab": "rune",
+   "name": "아득한 빛",
+   "slot": "紋章",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊時 50% 機率覺醒:20 秒內暴擊率 +20%、暴擊傷害 +50%(冷卻 90 秒)。常駐:暴擊率 +5%、暴擊傷害 +10%、對敵傷害 +5%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。 菁英紋章僅地城掉落(獵場不掉)。",
+   "src": [
+    "inv_rune",
+    "vortex",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-87"
+  },
+  {
+   "tab": "rune",
+   "name": "산맥 군주",
+   "slot": "紋章",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊時 50% 機率覺醒:20 秒內強打傷害 +60%,命中時追加 攻擊力×155% 傷害(每 3 秒一次)(冷卻 90 秒)。常駐:強打傷害 +8%、技能使用速度 +8%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。 菁英紋章僅地城掉落(獵場不掉)。",
+   "src": [
+    "inv_rune",
+    "vortex",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-88"
+  },
+  {
+   "tab": "rune",
+   "name": "흩날리는 검",
+   "slot": "紋章",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊時 50% 機率覺醒:35 秒內攻擊力 +35%、普攻速度 +20%、普攻追加打擊率 +20%(冷卻 90 秒)。常駐:普攻速度 +24%、普攻追加打擊率 +24%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。 菁英紋章僅地城掉落(獵場不掉)。",
+   "src": [
+    "inv_rune",
+    "vortex",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-89"
+  },
+  {
+   "tab": "rune",
+   "name": "대마법사",
+   "slot": "紋章",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊時 50% 機率覺醒:20 秒內攻擊力 +45%、詠唱及技能使用速度 +25%(冷卻 90 秒)。常駐:技能使用速度、詠唱/蓄力速度 +14%,蓄力技能傷害 +14%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。 菁英紋章僅地城掉落(獵場不掉)。",
+   "src": [
+    "inv_rune",
+    "vortex",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-90"
+  },
+  {
+   "tab": "rune",
+   "name": "인도하는 빛",
+   "slot": "紋章",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "使用終極技時,自身與 15m 內隊友攻擊力 +8%/15 秒;治療隊友時自身攻擊力 +20%/15 秒。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。 菁英紋章僅地城掉落(獵場不掉)。",
+   "src": [
+    "inv_rune",
+    "vortex",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-91"
+  },
+  {
+   "tab": "rune",
+   "name": "부서진 하늘",
+   "slot": "紋章",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "攻擊時 50% 機率覺醒:20 秒內連打傷害 +60%,命中時追加 攻擊力×29% 傷害(每 0.5 秒一次)(冷卻 90 秒)。常駐:連打傷害 +8%、冷卻恢復速度 +8%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。 菁英紋章僅地城掉落(獵場不掉)。",
+   "src": [
+    "inv_rune",
+    "vortex",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-92"
+  },
+  {
+   "tab": "rune",
+   "name": "순수한 힘",
+   "slot": "紋章",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "使用終極技時 30 秒內對敵傷害 +27%;終極技量表獲得量 +20%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。 菁英紋章僅地城掉落(獵場不掉)。",
+   "src": [
+    "inv_rune",
+    "vortex",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-93"
+  },
+  {
+   "tab": "rune",
+   "name": "무자비한 포식자",
+   "slot": "紋章",
+   "type": "傳說",
+   "grade": "★8 傳說",
+   "effect": "無防備攻擊時覺醒:20 秒內技能傷害 +55% 並重置所有技能冷卻(冷卻 90 秒)。常駐:對敵傷害 +21%。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。 菁英紋章僅地城掉落(獵場不掉)。",
+   "src": [
+    "inv_rune",
+    "vortex",
+    "gametoc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-94"
+  },
+  {
+   "tab": "rune",
+   "name": "붕괴+",
+   "cls": [
+    "戰士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「劍刃重擊(Blade Smash)」:範圍縮小但威力大增;對低於一定 HP 的敵人使用時獲得「壓倒」提升攻擊力;鬥志全滿時傷害增加,目標 HP 越低獲得越多鬥志。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-95"
+  },
+  {
+   "tab": "rune",
+   "name": "극점+",
+   "cls": [
+    "戰士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「突刺」:改為單體技能,持有「捕捉機會」期間威力大增;鬥志全滿時追加出血持續傷害並減少其他技能剩餘冷卻。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-96"
+  },
+  {
+   "tab": "rune",
+   "name": "광전사+",
+   "cls": [
+    "大劍戰士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「大劍術」:戰鬥節奏為 0 時可使用「生氣爆發」,獲得多項能力、戰鬥節奏與「猛攻」。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-97"
+  },
+  {
+   "tab": "rune",
+   "name": "봉쇄+",
+   "cls": [
+    "大劍戰士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「踏地」與「肩撞」:無論姿勢皆可使用肩撞;肩撞時提升戰鬥節奏,衝刺中防禦增加、不會倒地並生成護盾;肩撞冷卻減少。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-98"
+  },
+  {
+   "tab": "rune",
+   "name": "일섬+",
+   "cls": [
+    "劍術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「看破」:不再受對手行動影響,立即攻擊;進入專注狀態時立即重置看破冷卻。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-99"
+  },
+  {
+   "tab": "rune",
+   "name": "평정+",
+   "cls": [
+    "劍術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「秘劍」:使用時消耗專注,一段時間內提升自身造成傷害。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-100"
+  },
+  {
+   "tab": "rune",
+   "name": "닻+",
+   "cls": [
+    "弓箭手"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "以「錨射(Anchor Shot)」取代「逃脫步」:不再造成傷害,但一段時間內提升自身傷害與射程;之後可用「鋼索射擊」回到原位並攻擊。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-101"
+  },
+  {
+   "tab": "rune",
+   "name": "추적+",
+   "cls": [
+    "弓箭手"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「鷹擊射」:受影響的敵人死亡時重置鷹擊射冷卻。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-102"
+  },
+  {
+   "tab": "rune",
+   "name": "균열+",
+   "cls": [
+    "弩手"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "以「中空射擊」取代「衝擊爆炸」:觸發額外動作時追加發射更強的爆炸弩箭;不再裝填強化弩匣。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-103"
+  },
+  {
+   "tab": "rune",
+   "name": "산탄+",
+   "cls": [
+    "弩手"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「散射弩箭」:獲得大量終極技量表並造成強力傷害,但加入冷卻時間。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-104"
+  },
+  {
+   "tab": "rune",
+   "name": "돌개+",
+   "cls": [
+    "長弓兵"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "以「龍捲射擊」取代「破碎射擊」:發射產生旋風的特殊箭,把目標周圍敵人吸向中心並造成傷害。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-105"
+  },
+  {
+   "tab": "rune",
+   "name": "비연+",
+   "cls": [
+    "長弓兵"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「心臟追擊」:移除蓄力動作可快速施放,命中附加出血持續傷害。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-106"
+  },
+  {
+   "tab": "rune",
+   "name": "광륜+",
+   "cls": [
+    "治療師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「防護」:施放時擴散圓形波動,對周圍大範圍敵人造成傷害或治療隊友,並附加護盾與「衰弱」。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-107"
+  },
+  {
+   "tab": "rune",
+   "name": "개화+",
+   "cls": [
+    "治療師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「召喚精靈」:施放時依機率重置「生命脈動」冷卻,且短時間內生命脈動與防護威力提升。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-108"
+  },
+  {
+   "tab": "rune",
+   "name": "심판+",
+   "cls": [
+    "祭司"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「凱爾特十字」:以巨大聖徽重擊目標周圍小範圍敵人並治療隊友;對被破防的敵人追加傷害。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-109"
+  },
+  {
+   "tab": "rune",
+   "name": "축복+",
+   "cls": [
+    "祭司"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「召喚連結者」:連結隊友時追加攻擊改為範圍傷害,觸發率提升至 100%,但觸發週期變長。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-110"
+  },
+  {
+   "tab": "rune",
+   "name": "해일+",
+   "cls": [
+    "修道士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「疾湧」:「領悟」效果期間威力大增。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-111"
+  },
+  {
+   "tab": "rune",
+   "name": "뇌정+",
+   "cls": [
+    "修道士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「霹靂打」:施放時立即觸發「領悟」。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-112"
+  },
+  {
+   "tab": "rune",
+   "name": "우레+",
+   "cls": [
+    "法師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "以「雷霆(Thunder)」取代「閃電」:召喚雷雲持續落雷;改為超充能技能,傷害與攻擊次數增加。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-113"
+  },
+  {
+   "tab": "rune",
+   "name": "암석+",
+   "cls": [
+    "法師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「念動力」:生成的岩石環繞自身後飛向目標造成範圍傷害。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-114"
+  },
+  {
+   "tab": "rune",
+   "name": "청염+",
+   "cls": [
+    "火焰術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「火焰砲」:消耗全部熱能向目標發射爆炸火球,傷害與消耗熱能成正比,並依「燃燒之魂」階段再放大。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-115"
+  },
+  {
+   "tab": "rune",
+   "name": "발화+",
+   "cls": [
+    "火焰術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「爆炸」:依引爆的敵人與火焰數量,一段時間內生成熱能。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-116"
+  },
+  {
+   "tab": "rune",
+   "name": "섬광+",
+   "cls": [
+    "電擊術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「電磁風暴」:平時也能使用超越狀態的電磁風暴(需少量精神集中);最大層數 +1。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-117"
+  },
+  {
+   "tab": "rune",
+   "name": "환기+",
+   "cls": [
+    "電擊術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「過充電」:引導期間獲得過充電層數,每次使用技能消耗一層。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-118"
+  },
+  {
+   "tab": "rune",
+   "name": "빙하+",
+   "cls": [
+    "冰結術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「冰凍領域」:對受影響目標命中一定次數的冰結術士技能或附加冰結時,追加傷害並將其凍結。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-119"
+  },
+  {
+   "tab": "rune",
+   "name": "수정+",
+   "cls": [
+    "冰結術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「水晶刃」:命中受冰結影響的目標時暴擊率提升,暴擊時附加冰結。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-120"
+  },
+  {
+   "tab": "rune",
+   "name": "폭발+",
+   "cls": [
+    "盜賊"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「突襲」:經由突襲觸發毒爆時,先對目標附加中毒再引發毒性爆炸,波及周圍大範圍敵人。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-121"
+  },
+  {
+   "tab": "rune",
+   "name": "주입+",
+   "cls": [
+    "盜賊"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「隱身」:一段時間內毒爆傷害提升。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-122"
+  },
+  {
+   "tab": "rune",
+   "name": "강격+",
+   "cls": [
+    "格鬥家"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「翻身踢(Somersault)」:移除連段動作,以反擊命中時減少冷卻。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-123"
+  },
+  {
+   "tab": "rune",
+   "name": "약점+",
+   "cls": [
+    "格鬥家"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「蓄力拳(Charging Fist)」:移除蓄力動作,反擊時留下「弱點暴露」;對其造成的下一次連段技能無視部分防禦並提升暴擊率。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-124"
+  },
+  {
+   "tab": "rune",
+   "name": "천침+",
+   "cls": [
+    "雙劍士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "以「千針(Thousand Needles)」取代「分裂斬/分裂下擊」:高速連續攻擊前方敵人,越用傷害越高。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-125"
+  },
+  {
+   "tab": "rune",
+   "name": "기본+",
+   "cls": [
+    "雙劍士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「旋轉衝刺/螺旋衝刺」:移除位移,傷害判定改為普攻;旋轉衝刺冷卻增加。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-126"
+  },
+  {
+   "tab": "rune",
+   "name": "무아+",
+   "cls": [
+    "吟遊詩人"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「吟遊故事(Bard's Tale)」:靈感湧現時低機率獲得「究極樂思」,可演奏一次傳說舞曲。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-127"
+  },
+  {
+   "tab": "rune",
+   "name": "변주+",
+   "cls": [
+    "吟遊詩人"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「琴弦射擊」:有啟動中的樂思時傷害增加,並視為演奏兼打擊技能。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-128"
+  },
+  {
+   "tab": "rune",
+   "name": "발걸음+",
+   "cls": [
+    "舞者"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「前踏步」:進入熱情狀態時可使用一次範圍更強的強化前踏步。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-129"
+  },
+  {
+   "tab": "rune",
+   "name": "전환+",
+   "cls": [
+    "舞者"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「自然轉身」:依當前靈感狀態附加火傷或冰結並切換狀態。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-130"
+  },
+  {
+   "tab": "rune",
+   "name": "매혹+",
+   "cls": [
+    "樂師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「演奏:小夜曲」:改為單體技能,附加「餘韻」使目標每次被樂師攻擊時追加受傷。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-131"
+  },
+  {
+   "tab": "rune",
+   "name": "조율+",
+   "cls": [
+    "樂師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(新效果)",
+   "grade": "★8 傳說",
+   "effect": "改變「演奏:琶音」:施放時依機率提升心情(Mood),依提升量在一段時間內強化技巧技能。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_skill",
+    "inv_rune"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "rune-132"
+  },
+  {
+   "tab": "rune",
+   "name": "회오리+",
+   "cls": [
+    "雙劍士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-133"
+  },
+  {
+   "tab": "rune",
+   "name": "강화+",
+   "cls": [
+    "雙劍士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-134"
+  },
+  {
+   "tab": "rune",
+   "name": "속행+",
+   "cls": [
+    "雙劍士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-135"
+  },
+  {
+   "tab": "rune",
+   "name": "보름달+",
+   "cls": [
+    "雙劍士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-136"
+  },
+  {
+   "tab": "rune",
+   "name": "열상+",
+   "cls": [
+    "雙劍士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-137"
+  },
+  {
+   "tab": "rune",
+   "name": "질주+",
+   "cls": [
+    "雙劍士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-138"
+  },
+  {
+   "tab": "rune",
+   "name": "격파+",
+   "cls": [
+    "格鬥家"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-139"
+  },
+  {
+   "tab": "rune",
+   "name": "충돌+",
+   "cls": [
+    "格鬥家"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-140"
+  },
+  {
+   "tab": "rune",
+   "name": "전진+",
+   "cls": [
+    "格鬥家"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-141"
+  },
+  {
+   "tab": "rune",
+   "name": "열혈+",
+   "cls": [
+    "格鬥家"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-142"
+  },
+  {
+   "tab": "rune",
+   "name": "순발력+",
+   "cls": [
+    "格鬥家"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-143"
+  },
+  {
+   "tab": "rune",
+   "name": "도약+",
+   "cls": [
+    "格鬥家"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-144"
+  },
+  {
+   "tab": "rune",
+   "name": "땅거미+",
+   "cls": [
+    "盜賊"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-145"
+  },
+  {
+   "tab": "rune",
+   "name": "독무+",
+   "cls": [
+    "盜賊"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-146"
+  },
+  {
+   "tab": "rune",
+   "name": "독성+",
+   "cls": [
+    "盜賊"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-147"
+  },
+  {
+   "tab": "rune",
+   "name": "치밀함+",
+   "cls": [
+    "盜賊"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-148"
+  },
+  {
+   "tab": "rune",
+   "name": "교활함+",
+   "cls": [
+    "盜賊"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-149"
+  },
+  {
+   "tab": "rune",
+   "name": "투척+",
+   "cls": [
+    "盜賊"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-150"
+  },
+  {
+   "tab": "rune",
+   "name": "종장+",
+   "cls": [
+    "樂師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-151"
+  },
+  {
+   "tab": "rune",
+   "name": "흉성+",
+   "cls": [
+    "樂師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-152"
+  },
+  {
+   "tab": "rune",
+   "name": "속주+",
+   "cls": [
+    "樂師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-153"
+  },
+  {
+   "tab": "rune",
+   "name": "이중주+",
+   "cls": [
+    "樂師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-154"
+  },
+  {
+   "tab": "rune",
+   "name": "박애+",
+   "cls": [
+    "樂師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-155"
+  },
+  {
+   "tab": "rune",
+   "name": "공명+",
+   "cls": [
+    "樂師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-156"
+  },
+  {
+   "tab": "rune",
+   "name": "갈채+",
+   "cls": [
+    "舞者"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-157"
+  },
+  {
+   "tab": "rune",
+   "name": "나비+",
+   "cls": [
+    "舞者"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-158"
+  },
+  {
+   "tab": "rune",
+   "name": "간결함+",
+   "cls": [
+    "舞者"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-159"
+  },
+  {
+   "tab": "rune",
+   "name": "산뜻함+",
+   "cls": [
+    "舞者"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-160"
+  },
+  {
+   "tab": "rune",
+   "name": "다가옴+",
+   "cls": [
+    "舞者"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-161"
+  },
+  {
+   "tab": "rune",
+   "name": "정열+",
+   "cls": [
+    "舞者"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-162"
+  },
+  {
+   "tab": "rune",
+   "name": "화음+",
+   "cls": [
+    "吟遊詩人"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-163"
+  },
+  {
+   "tab": "rune",
+   "name": "조롱+",
+   "cls": [
+    "吟遊詩人"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-164"
+  },
+  {
+   "tab": "rune",
+   "name": "재치+",
+   "cls": [
+    "吟遊詩人"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-165"
+  },
+  {
+   "tab": "rune",
+   "name": "기만+",
+   "cls": [
+    "吟遊詩人"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-166"
+  },
+  {
+   "tab": "rune",
+   "name": "즉흥+",
+   "cls": [
+    "吟遊詩人"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-167"
+  },
+  {
+   "tab": "rune",
+   "name": "급습+",
+   "cls": [
+    "吟遊詩人"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-168"
+  },
+  {
+   "tab": "rune",
+   "name": "업화+",
+   "cls": [
+    "修道士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-169"
+  },
+  {
+   "tab": "rune",
+   "name": "응보+",
+   "cls": [
+    "修道士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-170"
+  },
+  {
+   "tab": "rune",
+   "name": "축성+",
+   "cls": [
+    "修道士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-171"
+  },
+  {
+   "tab": "rune",
+   "name": "광휘+",
+   "cls": [
+    "修道士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-172"
+  },
+  {
+   "tab": "rune",
+   "name": "정화+",
+   "cls": [
+    "修道士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-173"
+  },
+  {
+   "tab": "rune",
+   "name": "인과+",
+   "cls": [
+    "修道士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-174"
+  },
+  {
+   "tab": "rune",
+   "name": "빛줄기+",
+   "cls": [
+    "祭司"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-175"
+  },
+  {
+   "tab": "rune",
+   "name": "날개+",
+   "cls": [
+    "祭司"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-176"
+  },
+  {
+   "tab": "rune",
+   "name": "성전+",
+   "cls": [
+    "祭司"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-177"
+  },
+  {
+   "tab": "rune",
+   "name": "희생+",
+   "cls": [
+    "祭司"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-178"
+  },
+  {
+   "tab": "rune",
+   "name": "수레바퀴+",
+   "cls": [
+    "祭司"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-179"
+  },
+  {
+   "tab": "rune",
+   "name": "결속+",
+   "cls": [
+    "祭司"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-180"
+  },
+  {
+   "tab": "rune",
+   "name": "빛무리+",
+   "cls": [
+    "治療師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-181"
+  },
+  {
+   "tab": "rune",
+   "name": "억압+",
+   "cls": [
+    "治療師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-182"
+  },
+  {
+   "tab": "rune",
+   "name": "물결+",
+   "cls": [
+    "治療師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-183"
+  },
+  {
+   "tab": "rune",
+   "name": "감쌈+",
+   "cls": [
+    "治療師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-184"
+  },
+  {
+   "tab": "rune",
+   "name": "고동침+",
+   "cls": [
+    "治療師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-185"
+  },
+  {
+   "tab": "rune",
+   "name": "서약+",
+   "cls": [
+    "治療師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-186"
+  },
+  {
+   "tab": "rune",
+   "name": "집중+",
+   "cls": [
+    "長弓兵"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-187"
+  },
+  {
+   "tab": "rune",
+   "name": "초음파+",
+   "cls": [
+    "長弓兵"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-188"
+  },
+  {
+   "tab": "rune",
+   "name": "내상+",
+   "cls": [
+    "長弓兵"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-189"
+  },
+  {
+   "tab": "rune",
+   "name": "무너짐+",
+   "cls": [
+    "長弓兵"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-190"
+  },
+  {
+   "tab": "rune",
+   "name": "끈질김+",
+   "cls": [
+    "長弓兵"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-191"
+  },
+  {
+   "tab": "rune",
+   "name": "파쇄+",
+   "cls": [
+    "長弓兵"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-192"
+  },
+  {
+   "tab": "rune",
+   "name": "연쇄+",
+   "cls": [
+    "弩手"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-193"
+  },
+  {
+   "tab": "rune",
+   "name": "화약+",
+   "cls": [
+    "弩手"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-194"
+  },
+  {
+   "tab": "rune",
+   "name": "반전+",
+   "cls": [
+    "弩手"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-195"
+  },
+  {
+   "tab": "rune",
+   "name": "전류+",
+   "cls": [
+    "弩手"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-196"
+  },
+  {
+   "tab": "rune",
+   "name": "방해+",
+   "cls": [
+    "弩手"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-197"
+  },
+  {
+   "tab": "rune",
+   "name": "감전+",
+   "cls": [
+    "弩手"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-198"
+  },
+  {
+   "tab": "rune",
+   "name": "매+",
+   "cls": [
+    "弓箭手"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-199"
+  },
+  {
+   "tab": "rune",
+   "name": "치명적+",
+   "cls": [
+    "弓箭手"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-200"
+  },
+  {
+   "tab": "rune",
+   "name": "재빠른+",
+   "cls": [
+    "弓箭手"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-201"
+  },
+  {
+   "tab": "rune",
+   "name": "탈출+",
+   "cls": [
+    "弓箭手"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-202"
+  },
+  {
+   "tab": "rune",
+   "name": "날렵함+",
+   "cls": [
+    "弓箭手"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-203"
+  },
+  {
+   "tab": "rune",
+   "name": "몰아침+",
+   "cls": [
+    "弓箭手"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-204"
+  },
+  {
+   "tab": "rune",
+   "name": "낙화+",
+   "cls": [
+    "劍術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-205"
+  },
+  {
+   "tab": "rune",
+   "name": "관통+",
+   "cls": [
+    "劍術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-206"
+  },
+  {
+   "tab": "rune",
+   "name": "피바람+",
+   "cls": [
+    "劍術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-207"
+  },
+  {
+   "tab": "rune",
+   "name": "맹렬+",
+   "cls": [
+    "劍術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-208"
+  },
+  {
+   "tab": "rune",
+   "name": "무희+",
+   "cls": [
+    "劍術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-209"
+  },
+  {
+   "tab": "rune",
+   "name": "압박+",
+   "cls": [
+    "劍術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-210"
+  },
+  {
+   "tab": "rune",
+   "name": "탄력+",
+   "cls": [
+    "大劍戰士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-211"
+  },
+  {
+   "tab": "rune",
+   "name": "반격+",
+   "cls": [
+    "大劍戰士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-212"
+  },
+  {
+   "tab": "rune",
+   "name": "절단+",
+   "cls": [
+    "大劍戰士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-213"
+  },
+  {
+   "tab": "rune",
+   "name": "회심+",
+   "cls": [
+    "大劍戰士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-214"
+  },
+  {
+   "tab": "rune",
+   "name": "분노+",
+   "cls": [
+    "大劍戰士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-215"
+  },
+  {
+   "tab": "rune",
+   "name": "회전+",
+   "cls": [
+    "大劍戰士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-216"
+  },
+  {
+   "tab": "rune",
+   "name": "돌격+",
+   "cls": [
+    "戰士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-217"
+  },
+  {
+   "tab": "rune",
+   "name": "맹공+",
+   "cls": [
+    "戰士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-218"
+  },
+  {
+   "tab": "rune",
+   "name": "패기+",
+   "cls": [
+    "戰士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-219"
+  },
+  {
+   "tab": "rune",
+   "name": "포효+",
+   "cls": [
+    "戰士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-220"
+  },
+  {
+   "tab": "rune",
+   "name": "돌진+",
+   "cls": [
+    "戰士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-221"
+  },
+  {
+   "tab": "rune",
+   "name": "참격+",
+   "cls": [
+    "戰士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-222"
+  },
+  {
+   "tab": "rune",
+   "name": "방전+",
+   "cls": [
+    "電擊術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-223"
+  },
+  {
+   "tab": "rune",
+   "name": "도관+",
+   "cls": [
+    "電擊術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-224"
+  },
+  {
+   "tab": "rune",
+   "name": "벼락+",
+   "cls": [
+    "電擊術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-225"
+  },
+  {
+   "tab": "rune",
+   "name": "장막+",
+   "cls": [
+    "電擊術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-226"
+  },
+  {
+   "tab": "rune",
+   "name": "역장+",
+   "cls": [
+    "電擊術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-227"
+  },
+  {
+   "tab": "rune",
+   "name": "천둥+",
+   "cls": [
+    "電擊術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-228"
+  },
+  {
+   "tab": "rune",
+   "name": "잿더미+",
+   "cls": [
+    "火焰術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-229"
+  },
+  {
+   "tab": "rune",
+   "name": "불씨+",
+   "cls": [
+    "火焰術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-230"
+  },
+  {
+   "tab": "rune",
+   "name": "열풍+",
+   "cls": [
+    "火焰術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-231"
+  },
+  {
+   "tab": "rune",
+   "name": "분출+",
+   "cls": [
+    "火焰術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-232"
+  },
+  {
+   "tab": "rune",
+   "name": "화력+",
+   "cls": [
+    "火焰術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-233"
+  },
+  {
+   "tab": "rune",
+   "name": "불기둥+",
+   "cls": [
+    "火焰術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-234"
+  },
+  {
+   "tab": "rune",
+   "name": "오로라+",
+   "cls": [
+    "冰結術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-235"
+  },
+  {
+   "tab": "rune",
+   "name": "빙검+",
+   "cls": [
+    "冰結術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-236"
+  },
+  {
+   "tab": "rune",
+   "name": "파편+",
+   "cls": [
+    "冰結術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-237"
+  },
+  {
+   "tab": "rune",
+   "name": "겨울+",
+   "cls": [
+    "冰結術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-238"
+  },
+  {
+   "tab": "rune",
+   "name": "고드름+",
+   "cls": [
+    "冰結術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-239"
+  },
+  {
+   "tab": "rune",
+   "name": "북풍+",
+   "cls": [
+    "冰結術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-240"
+  },
+  {
+   "tab": "rune",
+   "name": "서리가시+",
+   "cls": [
+    "法師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-241"
+  },
+  {
+   "tab": "rune",
+   "name": "운석+",
+   "cls": [
+    "法師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-242"
+  },
+  {
+   "tab": "rune",
+   "name": "증폭+",
+   "cls": [
+    "法師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-243"
+  },
+  {
+   "tab": "rune",
+   "name": "깜빡임+",
+   "cls": [
+    "法師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-244"
+  },
+  {
+   "tab": "rune",
+   "name": "산사태+",
+   "cls": [
+    "法師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-245"
+  },
+  {
+   "tab": "rune",
+   "name": "낙뢰+",
+   "cls": [
+    "法師"
+   ],
+   "slot": "飾品",
+   "type": "技能符文(既有效果 S1 版)",
+   "grade": "★8 傳說",
+   "effect": "既有技能符文效果的 S1 ★8 版本。中文效果整理中,請點來源看 Inven 原文。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值(本站未整理)",
+    "新/舊分類為依官方「每職業 8 種=既有 6+新 2」推定"
+   ],
+   "img": null,
+   "id": "rune-246"
+  },
+  {
+   "tab": "rune",
+   "name": "나락+",
+   "cls": [
+    "暗黑術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文",
+   "grade": "★8 傳說",
+   "effect": "暗黑術士(S1 期間新增職業)專屬飾品符文。效果文本站未整理,請見來源。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值",
+    "暗黑術士實裝日期"
+   ],
+   "img": null,
+   "id": "rune-247"
+  },
+  {
+   "tab": "rune",
+   "name": "제사장+",
+   "cls": [
+    "暗黑術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文",
+   "grade": "★8 傳說",
+   "effect": "暗黑術士(S1 期間新增職業)專屬飾品符文。效果文本站未整理,請見來源。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值",
+    "暗黑術士實裝日期"
+   ],
+   "img": null,
+   "id": "rune-248"
+  },
+  {
+   "tab": "rune",
+   "name": "광기+",
+   "cls": [
+    "暗黑術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文",
+   "grade": "★8 傳說",
+   "effect": "暗黑術士(S1 期間新增職業)專屬飾品符文。效果文本站未整理,請見來源。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值",
+    "暗黑術士實裝日期"
+   ],
+   "img": null,
+   "id": "rune-249"
+  },
+  {
+   "tab": "rune",
+   "name": "심연+",
+   "cls": [
+    "暗黑術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文",
+   "grade": "★8 傳說",
+   "effect": "暗黑術士(S1 期間新增職業)專屬飾品符文。效果文本站未整理,請見來源。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值",
+    "暗黑術士實裝日期"
+   ],
+   "img": null,
+   "id": "rune-250"
+  },
+  {
+   "tab": "rune",
+   "name": "타락+",
+   "cls": [
+    "暗黑術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文",
+   "grade": "★8 傳說",
+   "effect": "暗黑術士(S1 期間新增職業)專屬飾品符文。效果文本站未整理,請見來源。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值",
+    "暗黑術士實裝日期"
+   ],
+   "img": null,
+   "id": "rune-251"
+  },
+  {
+   "tab": "rune",
+   "name": "속박+",
+   "cls": [
+    "暗黑術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文",
+   "grade": "★8 傳說",
+   "effect": "暗黑術士(S1 期間新增職業)專屬飾品符文。效果文本站未整理,請見來源。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值",
+    "暗黑術士實裝日期"
+   ],
+   "img": null,
+   "id": "rune-252"
+  },
+  {
+   "tab": "rune",
+   "name": "절제+",
+   "cls": [
+    "暗黑術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文",
+   "grade": "★8 傳說",
+   "effect": "暗黑術士(S1 期間新增職業)專屬飾品符文。效果文本站未整理,請見來源。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值",
+    "暗黑術士實裝日期"
+   ],
+   "img": null,
+   "id": "rune-253"
+  },
+  {
+   "tab": "rune",
+   "name": "착취+",
+   "cls": [
+    "暗黑術士"
+   ],
+   "slot": "飾品",
+   "type": "技能符文",
+   "grade": "★8 傳說",
+   "effect": "暗黑術士(S1 期間新增職業)專屬飾品符文。效果文本站未整理,請見來源。",
+   "obtain": "룬 승급(升級)、페카/페론 고분、센마이 평원 사냥터、바리 어비스 等 S1 新內容掉落;★7 史詩升級失敗獲得「미지의 룬 조각」,集 100 個換未持有的 ★8 傳說符文。",
+   "src": [
+    "inv_rune"
+   ],
+   "unconfirmed": [
+    "效果數值",
+    "暗黑術士實裝日期"
+   ],
+   "img": null,
+   "id": "rune-254"
+  },
+  {
+   "tab": "gear",
+   "name": "인챈트 스크롤: 덩굴",
+   "slot": "防具",
+   "type": "新附魔",
+   "grade": "S1",
+   "effect": "基本:攻擊力 +170、暴擊 +40。另隨機 0~2 個額外效果(五維 12~17;破防/減傷/強打/快攻/連擊/連打/技能威力/快速技能/範圍/急所迴避/暴擊/追加打/回復/終極技 17~22;追加 HP 62~67)。可再做「附魔增幅」:攻擊 +170→+187→+204 / +1.5%→+1.6%→+1.7%。",
+   "obtain": "S1 地城與獵場掉落「新附魔完成品」與「新附魔碎片」。",
+   "src": [
+    "blog_lohol",
+    "inv_patch",
+    "vortex"
+   ],
+   "unconfirmed": [
+    "各附魔的具體掉落地點"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "gear-255"
+  },
+  {
+   "tab": "gear",
+   "name": "인챈트 스크롤: 돌풍",
+   "slot": "防具",
+   "type": "新附魔",
+   "grade": "S1",
+   "effect": "基本:攻擊力 +170、終極技 +40。另隨機 0~2 個額外效果(五維 12~17;破防/減傷/強打/快攻/連擊/連打/技能威力/快速技能/範圍/急所迴避/暴擊/追加打/回復/終極技 17~22;追加 HP 62~67)。可再做「附魔增幅」:攻擊 +170→+187→+204 / +1.5%→+1.6%→+1.7%。",
+   "obtain": "S1 地城與獵場掉落「新附魔完成品」與「新附魔碎片」。",
+   "src": [
+    "blog_lohol",
+    "inv_patch",
+    "vortex"
+   ],
+   "unconfirmed": [
+    "各附魔的具體掉落地點"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "gear-256"
+  },
+  {
+   "tab": "gear",
+   "name": "인챈트 스크롤: 올빼미",
+   "slot": "防具",
+   "type": "新附魔",
+   "grade": "S1",
+   "effect": "基本:攻擊力 +170、快速技能 +40。另隨機 0~2 個額外效果(五維 12~17;破防/減傷/強打/快攻/連擊/連打/技能威力/快速技能/範圍/急所迴避/暴擊/追加打/回復/終極技 17~22;追加 HP 62~67)。可再做「附魔增幅」:攻擊 +170→+187→+204 / +1.5%→+1.6%→+1.7%。",
+   "obtain": "S1 地城與獵場掉落「新附魔完成品」與「新附魔碎片」。",
+   "src": [
+    "blog_lohol",
+    "inv_patch",
+    "vortex"
+   ],
+   "unconfirmed": [
+    "各附魔的具體掉落地點"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "gear-257"
+  },
+  {
+   "tab": "gear",
+   "name": "인챈트 스크롤: 폭스헌터",
+   "slot": "飾品",
+   "type": "新附魔",
+   "grade": "S1",
+   "effect": "基本:攻擊力 +1.5%、技能威力 +40。另隨機 0~2 個額外效果(五維 12~17;破防/減傷/強打/快攻/連擊/連打/技能威力/快速技能/範圍/急所迴避/暴擊/追加打/回復/終極技 17~22;追加 HP 62~67)。可再做「附魔增幅」:攻擊 +170→+187→+204 / +1.5%→+1.6%→+1.7%。",
+   "obtain": "S1 地城與獵場掉落「新附魔完成品」與「新附魔碎片」。",
+   "src": [
+    "blog_lohol",
+    "inv_patch",
+    "vortex"
+   ],
+   "unconfirmed": [
+    "各附魔的具體掉落地點"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "gear-258"
+  },
+  {
+   "tab": "gear",
+   "name": "인챈트 스크롤: 회복",
+   "slot": "飾品",
+   "type": "新附魔",
+   "grade": "S1",
+   "effect": "基本:攻擊力 +1.5%、回復力 +40。另隨機 0~2 個額外效果(五維 12~17;破防/減傷/強打/快攻/連擊/連打/技能威力/快速技能/範圍/急所迴避/暴擊/追加打/回復/終極技 17~22;追加 HP 62~67)。可再做「附魔增幅」:攻擊 +170→+187→+204 / +1.5%→+1.6%→+1.7%。",
+   "obtain": "S1 地城與獵場掉落「新附魔完成品」與「新附魔碎片」。",
+   "src": [
+    "blog_lohol",
+    "inv_patch",
+    "vortex"
+   ],
+   "unconfirmed": [
+    "各附魔的具體掉落地點"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "gear-259"
+  },
+  {
+   "tab": "gear",
+   "name": "인챈트 스크롤: 루비",
+   "slot": "飾品",
+   "type": "新附魔",
+   "grade": "S1",
+   "effect": "基本:攻擊力 +1.5%、傷害減少 +40。另隨機 0~2 個額外效果(五維 12~17;破防/減傷/強打/快攻/連擊/連打/技能威力/快速技能/範圍/急所迴避/暴擊/追加打/回復/終極技 17~22;追加 HP 62~67)。可再做「附魔增幅」:攻擊 +170→+187→+204 / +1.5%→+1.6%→+1.7%。",
+   "obtain": "S1 地城與獵場掉落「新附魔完成品」與「新附魔碎片」。",
+   "src": [
+    "blog_lohol",
+    "inv_patch",
+    "vortex"
+   ],
+   "unconfirmed": [
+    "各附魔的具體掉落地點"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "gear-260"
+  },
+  {
+   "tab": "gear",
+   "name": "인챈트 스크롤: 몰아침",
+   "slot": "紋章",
+   "type": "新附魔",
+   "grade": "S1",
+   "effect": "基本:攻擊力 +170、連打傷害 +1%。另隨機 0~2 個額外效果(五維 12~17;破防/減傷/強打/快攻/連擊/連打/技能威力/快速技能/範圍/急所迴避/暴擊/追加打/回復/終極技 17~22;追加 HP 62~67)。可再做「附魔增幅」:攻擊 +170→+187→+204 / +1.5%→+1.6%→+1.7%。",
+   "obtain": "S1 地城與獵場掉落「新附魔完成品」與「新附魔碎片」。",
+   "src": [
+    "blog_lohol",
+    "inv_patch",
+    "vortex"
+   ],
+   "unconfirmed": [
+    "各附魔的具體掉落地點"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "gear-261"
+  },
+  {
+   "tab": "gear",
+   "name": "인챈트 스크롤: 분쇄",
+   "slot": "紋章",
+   "type": "新附魔",
+   "grade": "S1",
+   "effect": "基本:攻擊力 +170、強打傷害 +1%。另隨機 0~2 個額外效果(五維 12~17;破防/減傷/強打/快攻/連擊/連打/技能威力/快速技能/範圍/急所迴避/暴擊/追加打/回復/終極技 17~22;追加 HP 62~67)。可再做「附魔增幅」:攻擊 +170→+187→+204 / +1.5%→+1.6%→+1.7%。",
+   "obtain": "S1 地城與獵場掉落「新附魔完成品」與「新附魔碎片」。",
+   "src": [
+    "blog_lohol",
+    "inv_patch",
+    "vortex"
+   ],
+   "unconfirmed": [
+    "各附魔的具體掉落地點"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "gear-262"
+  },
+  {
+   "tab": "gear",
+   "name": "인챈트 스크롤: 확산",
+   "slot": "紋章",
+   "type": "新附魔",
+   "grade": "S1",
+   "effect": "基本:攻擊力 +170、多段傷害 +1%。另隨機 0~2 個額外效果(五維 12~17;破防/減傷/強打/快攻/連擊/連打/技能威力/快速技能/範圍/急所迴避/暴擊/追加打/回復/終極技 17~22;追加 HP 62~67)。可再做「附魔增幅」:攻擊 +170→+187→+204 / +1.5%→+1.6%→+1.7%。",
+   "obtain": "S1 地城與獵場掉落「新附魔完成品」與「新附魔碎片」。",
+   "src": [
+    "blog_lohol",
+    "inv_patch",
+    "vortex"
+   ],
+   "unconfirmed": [
+    "各附魔的具體掉落地點"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "gear-263"
+  },
+  {
+   "tab": "gear",
+   "name": "푸른 달의 인장(藍月印章)",
+   "slot": "全部位",
+   "type": "印章",
+   "grade": "S1",
+   "effect": "可用在已上「星之印章」的欄位,覆蓋原效果,且可在同一欄位再追加一次(最多改 2 種能力)。武器 攻擊 +500(另隨機:力/幸、力/意、巧/幸、巧/意、智/幸、智/意 各 +25~30);紋章 攻擊 +11%;項鍊 攻擊 +250;帽/衣/褲/手/鞋 防禦 +180;戒指 防禦 +80。",
+   "obtain": "S1 地城與獵場掉落。",
+   "src": [
+    "blog_lohol",
+    "inv_patch",
+    "vortex"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "gear-264"
+  },
+  {
+   "tab": "gear",
+   "name": "클래스 마스터 엠블럼(職業大師紋章)",
+   "slot": "紋章",
+   "type": "紋章",
+   "grade": "S1",
+   "effect": "強化各職業核心被動為「+」版。例:大劍戰士「猛攻+」(觸發率大增、復仇額外疊層);樂師「永恆旋律+」(Moderato 期間全技能冷卻 -2 秒);劍術士使用秘劍時獲得暴擊/強打/連打增傷並提升層數與持續時間。需用「性能注入」把舊紋章的符文/刻印轉移過來。",
+   "obtain": "角色 Lv85+任一職業 Lv65 → 完成「도약의 증표」任務得 職業大師獎章 5 個 → 向伊曼馬哈 NPC 아이던 購買;同職業再次購買 0 獎章。",
+   "src": [
+    "blog_master",
+    "inv_patch",
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "多數職業的具體效果數值"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "gear-265"
+  },
+  {
+   "tab": "gear",
+   "name": "에픽 보석 / 스타프리즘 상위",
+   "slot": "寶石",
+   "type": "寶石",
+   "grade": "史詩",
+   "effect": "新增史詩稀有度寶石(星稜鏡上位);헬리오도르/그린 헬리오도르 可用 루벨라이트 合成成長(루벨라이트:全能力 +22、最大 HP +180)。",
+   "obtain": "寶石合成;루벨라이트 含於付費 토탈 패키지。",
+   "src": [
+    "inv_patch",
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "史詩寶石各項數值"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "gear-266"
+  },
+  {
+   "tab": "gear",
+   "name": "75~85 等裝備(武器/防具/飾品)",
+   "slot": "全部位",
+   "type": "可製作裝備",
+   "grade": "Lv75~85",
+   "effect": "製作台 Lv5 新增穿戴等級 75~85 的武器、防具、飾品;另有地城掉落的「눈이 각인된(刻眼)」武器/防具/飾品。",
+   "obtain": "武器/防具/多用途製作台 Lv5 製作;페론 고분 等地城掉落。",
+   "src": [
+    "blog_lohol",
+    "vortex"
+   ],
+   "unconfirmed": [
+    "個別裝備名稱、攻擊力與配方材料"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "gear-267"
+  },
+  {
+   "tab": "gear",
+   "name": "룬 기억 / 룬 워드 / 기억 각인",
+   "slot": "系統",
+   "type": "符文系統",
+   "grade": "★8",
+   "effect": "取得已鑑定的 ★8 傳說/神話符文(或刻有它的裝備)時自動登錄「記憶中的符文」;集滿組合可啟動「符文字(Rune Word)」效果,最多選 5 種;「記憶刻印」可把記憶中的傳說符文刻到已有傳說符文的裝備上(不消耗符文,只替換唯一效果與名稱)。",
+   "obtain": "系統功能。",
+   "src": [
+    "blog_lohol"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "gear-268"
+  },
+  {
+   "tab": "gear",
+   "name": "초월 각인(超越刻印)",
+   "slot": "武器/防具/飾品",
+   "type": "符文強化",
+   "grade": "★8→超越",
+   "effect": "把 ★8 傳說符文再升級。需先在 반호르 NPC 아이데른 完成任務,且只能在他那裡刻印。材料見「製作」分頁的 룬새김/룬결속 裝飾。",
+   "obtain": "2025-11-13 更新(S1 後續)。",
+   "src": [
+    "inv_trans"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "gear-269"
+  },
+  {
+   "tab": "craft",
+   "name": "최상급 옷감+(最上級布料+)",
+   "slot": "衣料加工設施 Lv5",
+   "type": "加工",
+   "grade": "Lv5",
+   "effect": "產出 ×3。材料:최상급 옷감 ×5、최상급 양털+ ×20(新)、양털 ×20。加工時間 5 小時",
+   "obtain": "衣料加工設施 Lv5",
+   "src": [
+    "inv_proc"
+   ],
+   "unconfirmed": [],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-270"
+  },
+  {
+   "tab": "craft",
+   "name": "최상급 목재+(最上級木材+)",
+   "slot": "木材加工設施 Lv5",
+   "type": "加工",
+   "grade": "Lv5",
+   "effect": "產出 ×3。材料:최상급 목재+ ×5(原文如此)、최상급 통나무+ ×20(新)、나무 진액 ×20。加工時間 5 小時",
+   "obtain": "木材加工設施 Lv5",
+   "src": [
+    "inv_proc"
+   ],
+   "unconfirmed": [],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-271"
+  },
+  {
+   "tab": "craft",
+   "name": "운철괴(隕鐵錠)",
+   "slot": "金屬加工設施 Lv5",
+   "type": "加工",
+   "grade": "Lv5",
+   "effect": "產出 ×3。材料:은합금괴 ×4、운철 광석 ×20(新)、석탄 ×20。加工時間 5 小時",
+   "obtain": "金屬加工設施 Lv5",
+   "src": [
+    "inv_proc"
+   ],
+   "unconfirmed": [],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-272"
+  },
+  {
+   "tab": "craft",
+   "name": "최상급 가죽+(最上級皮革+)",
+   "slot": "皮革加工設施 Lv5",
+   "type": "加工",
+   "grade": "Lv5",
+   "effect": "產出 ×3。材料:최상급 가죽 ×5、최상급 생가죽+(新,數量未列)、타닌 가루 ×20。加工時間 5 小時",
+   "obtain": "皮革加工設施 Lv5",
+   "src": [
+    "inv_proc"
+   ],
+   "unconfirmed": [
+    "최상급 생가죽+ 所需數量"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-273"
+  },
+  {
+   "tab": "craft",
+   "name": "진정초 가루(鎮靜草粉)",
+   "slot": "藥品加工設施 Lv5",
+   "type": "加工",
+   "grade": "Lv5",
+   "effect": "產出 ×5。材料:진정초 ×20(新)。加工時間 30 分",
+   "obtain": "藥品加工設施 Lv5",
+   "src": [
+    "inv_proc"
+   ],
+   "unconfirmed": [],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-274"
+  },
+  {
+   "tab": "craft",
+   "name": "솔솔 버섯 포자(솔솔菇孢子)",
+   "slot": "藥品加工設施 Lv5",
+   "type": "加工",
+   "grade": "Lv5",
+   "effect": "產出 ×15。材料:솔솔 버섯 ×30(新)、종이 ×3。加工時間 35 分",
+   "obtain": "藥品加工設施 Lv5",
+   "src": [
+    "inv_proc"
+   ],
+   "unconfirmed": [],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-275"
+  },
+  {
+   "tab": "craft",
+   "name": "솔솔 버섯 진액(솔솔菇精華)",
+   "slot": "藥品加工設施 Lv5",
+   "type": "加工",
+   "grade": "Lv5",
+   "effect": "產出 ×5。材料:솔솔 버섯 포자 ×10、새록 버섯 진액 ×10。加工時間 2 小時",
+   "obtain": "藥品加工設施 Lv5",
+   "src": [
+    "inv_proc"
+   ],
+   "unconfirmed": [],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-276"
+  },
+  {
+   "tab": "craft",
+   "name": "봉인의 결정(封印結晶)",
+   "slot": "藥品加工設施 Lv5",
+   "type": "加工",
+   "grade": "Lv5",
+   "effect": "材料:황혼잠자리 ×3(新)、마나 허브 ×10、점토 ×3。加工時間 10 分",
+   "obtain": "藥品加工設施 Lv5",
+   "src": [
+    "inv_proc"
+   ],
+   "unconfirmed": [],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-277"
+  },
+  {
+   "tab": "craft",
+   "name": "환영 가루(幻影粉)",
+   "slot": "藥品加工設施 Lv5",
+   "type": "加工",
+   "grade": "Lv5",
+   "effect": "產出 ×5。材料:벼락 맞은 나뭇가지 ×20(新)、나비잠자리 ×10(新)。加工時間 30 分",
+   "obtain": "藥品加工設施 Lv5",
+   "src": [
+    "inv_proc"
+   ],
+   "unconfirmed": [],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-278"
+  },
+  {
+   "tab": "craft",
+   "name": "물에 불린 쌀(泡水米)",
+   "slot": "食材加工 Lv5",
+   "type": "加工",
+   "grade": "Lv5",
+   "effect": "產出 ×5。材料:쌀 ×30(新)、물이 든 병 ×1。加工時間 10 分",
+   "obtain": "食材加工 Lv5",
+   "src": [
+    "inv_proc"
+   ],
+   "unconfirmed": [],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-279"
+  },
+  {
+   "tab": "craft",
+   "name": "밥(白飯)",
+   "slot": "食材加工 Lv5",
+   "type": "加工",
+   "grade": "Lv5",
+   "effect": "產出 ×3。材料:물에 불린 쌀 ×8、물이 든 병 ×2。加工時間 75 分",
+   "obtain": "食材加工 Lv5",
+   "src": [
+    "inv_proc"
+   ],
+   "unconfirmed": [],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-280"
+  },
+  {
+   "tab": "craft",
+   "name": "말린 찻잎(乾茶葉)",
+   "slot": "食材加工 Lv5",
+   "type": "加工",
+   "grade": "Lv5",
+   "effect": "產出 ×3。材料:찻잎 ×30(新)。加工時間 1 小時",
+   "obtain": "食材加工 Lv5",
+   "src": [
+    "inv_proc"
+   ],
+   "unconfirmed": [],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-281"
+  },
+  {
+   "tab": "craft",
+   "name": "발효된 찻잎(發酵茶葉)",
+   "slot": "食材加工 Lv5",
+   "type": "加工",
+   "grade": "Lv5",
+   "effect": "產出 ×3。材料:말린 찻잎 ×5、옷감 ×1。加工時間 2 小時",
+   "obtain": "食材加工 Lv5",
+   "src": [
+    "inv_proc"
+   ],
+   "unconfirmed": [],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-282"
+  },
+  {
+   "tab": "craft",
+   "name": "룬새김 장식(武器/項鍊/戒指 超越刻印用)",
+   "slot": "多用途製作台 Lv5",
+   "type": "製作",
+   "grade": "超越刻印",
+   "effect": "由 3 個零件組成:룬새김 금속판(운철괴 ×9、마력 회로 ×5、분노의 파편 ×50、연금술 부스러기 ×165);룬새김 원형 목재(최상급 목재 ×9、마력 회로 ×5、분노의 파편 ×50、연금술 부스러기 ×165);룬새김 마나 결정(은합금괴 ×15、마력 기폭제 ×10、마력 회로 ×5、망각의 파편 ×50、변화의 핵 ×200)",
+   "obtain": "多用途製作台 Lv5;마력 회로 來自 타바르타스 레이드(2025-11 S1 後續)。",
+   "src": [
+    "inv_trans"
+   ],
+   "unconfirmed": [
+    "組合成「裝飾」本身的額外材料(原文只列 3 零件)",
+    "원문 「말겨 회로」疑為 마력 회로 錯字"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-283"
+  },
+  {
+   "tab": "craft",
+   "name": "룬결속 장식(防具 超越刻印用)",
+   "slot": "多用途製作台 Lv5",
+   "type": "製作",
+   "grade": "超越刻印",
+   "effect": "由 3 個零件組成:룬결속 금속판(운철괴 ×9、마력 회로 ×5、야성의 파편 ×50、연금술 부스러기 ×165);룬결속 가죽끈(최상급 가죽+ ×9、마력 회로 ×5、야성의 파편 ×50、연금술 부스러기 ×165);룬결속 매듭(최상급 옷감 ×9、마력 회로 ×5、망각의 파편 ×50、변화의 핵 ×200)",
+   "obtain": "多用途製作台 Lv5;마력 회로 來自 타바르타스 레이드(2025-11 S1 後續)。",
+   "src": [
+    "inv_trans"
+   ],
+   "unconfirmed": [
+    "組合成「裝飾」本身的額外材料(原文只列 3 零件)",
+    "원문 「말겨 회로」疑為 마력 회로 錯字"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-284"
+  },
+  {
+   "tab": "craft",
+   "name": "뛰어난 회복 물약S / 뛰어난 자동회복 물약S",
+   "slot": "藥品製作台 Lv5",
+   "type": "製作",
+   "grade": "Lv5",
+   "effect": "S1 新增可製作品項。配方材料未在可取得的資料中列出。",
+   "obtain": "藥品製作台 Lv5",
+   "src": [
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "材料與數量"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-285"
+  },
+  {
+   "tab": "craft",
+   "name": "최상급 붕대 / 내열·방한·절연·축복·봉인 붕대",
+   "slot": "藥品製作台 Lv5",
+   "type": "製作",
+   "grade": "Lv5",
+   "effect": "S1 新增可製作品項。配方材料未在可取得的資料中列出。",
+   "obtain": "藥品製作台 Lv5",
+   "src": [
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "材料與數量"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-286"
+  },
+  {
+   "tab": "craft",
+   "name": "섬세한 채집 도구 8종(伐木斧、十字鎬、藥草鋤、羊毛剪、鋤頭、鐮刀、捕蟲網、釣竿;Lv75)",
+   "slot": "多用途製作台 Lv5",
+   "type": "製作",
+   "grade": "Lv5",
+   "effect": "S1 新增可製作品項。配方材料未在可取得的資料中列出。",
+   "obtain": "多用途製作台 Lv5",
+   "src": [
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "材料與數量"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-287"
+  },
+  {
+   "tab": "craft",
+   "name": "흰 닭 / 갈색 닭 변신 인형(雞變身玩偶)",
+   "slot": "多用途製作台 Lv5",
+   "type": "製作",
+   "grade": "Lv5",
+   "effect": "S1 新增可製作品項。配方材料未在可取得的資料中列出。",
+   "obtain": "多用途製作台 Lv5",
+   "src": [
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "材料與數量"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-288"
+  },
+  {
+   "tab": "craft",
+   "name": "Lv75~85 武器 / 防具 / 飾品",
+   "slot": "武器/防具/多用途製作台 Lv5",
+   "type": "製作",
+   "grade": "Lv5",
+   "effect": "S1 新增可製作品項。配方材料未在可取得的資料中列出。",
+   "obtain": "武器/防具/多用途製作台 Lv5",
+   "src": [
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "材料與數量"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-289"
+  },
+  {
+   "tab": "craft",
+   "name": "카레라이스",
+   "slot": "料理",
+   "type": "料理",
+   "grade": "S1",
+   "effect": "效果:力 +115;幸運 +115",
+   "obtain": "料理技能製作",
+   "src": [
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "料理配方材料"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-290"
+  },
+  {
+   "tab": "craft",
+   "name": "미트 포트파이",
+   "slot": "料理",
+   "type": "料理",
+   "grade": "S1",
+   "effect": "效果:力 +115;意志 +115",
+   "obtain": "料理技能製作",
+   "src": [
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "料理配方材料"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-291"
+  },
+  {
+   "tab": "craft",
+   "name": "토마토 리조토",
+   "slot": "料理",
+   "type": "料理",
+   "grade": "S1",
+   "effect": "效果:敏捷 +115;幸運 +115",
+   "obtain": "料理技能製作",
+   "src": [
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "料理配方材料"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-292"
+  },
+  {
+   "tab": "craft",
+   "name": "호박 수프",
+   "slot": "料理",
+   "type": "料理",
+   "grade": "S1",
+   "effect": "效果:敏捷 +115;意志 +115",
+   "obtain": "料理技能製作",
+   "src": [
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "料理配方材料"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-293"
+  },
+  {
+   "tab": "craft",
+   "name": "녹차 크레이프 케이크",
+   "slot": "料理",
+   "type": "料理",
+   "grade": "S1",
+   "effect": "效果:智力 +115;幸運 +115",
+   "obtain": "料理技能製作",
+   "src": [
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "料理配方材料"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-294"
+  },
+  {
+   "tab": "craft",
+   "name": "호박 파이",
+   "slot": "料理",
+   "type": "料理",
+   "grade": "S1",
+   "effect": "效果:智力 +115;意志 +115",
+   "obtain": "料理技能製作",
+   "src": [
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "料理配方材料"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-295"
+  },
+  {
+   "tab": "craft",
+   "name": "금은 매운탕",
+   "slot": "料理",
+   "type": "料理",
+   "grade": "S1",
+   "effect": "效果:全能力 +155;2 人以上在營火分食:10 分鐘內 攻擊/防禦 +170×隊員數",
+   "obtain": "料理技能製作",
+   "src": [
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "料理配方材料"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-296"
+  },
+  {
+   "tab": "craft",
+   "name": "송어 파피요트",
+   "slot": "料理",
+   "type": "料理",
+   "grade": "S1",
+   "effect": "效果:全能力 +155;2 人以上在營火分食:終極技量表全滿",
+   "obtain": "料理技能製作",
+   "src": [
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "料理配方材料"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-297"
+  },
+  {
+   "tab": "craft",
+   "name": "옥수수차",
+   "slot": "料理",
+   "type": "料理",
+   "grade": "S1",
+   "effect": "效果:意志 +1;生活經驗 +1%",
+   "obtain": "料理技能製作",
+   "src": [
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "料理配方材料"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-298"
+  },
+  {
+   "tab": "craft",
+   "name": "녹차",
+   "slot": "料理",
+   "type": "料理",
+   "grade": "S1",
+   "effect": "效果:意志 +3;生活經驗 +2%",
+   "obtain": "料理技能製作",
+   "src": [
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "料理配方材料"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-299"
+  },
+  {
+   "tab": "craft",
+   "name": "홍차",
+   "slot": "料理",
+   "type": "料理",
+   "grade": "S1",
+   "effect": "效果:意志 +5;生活經驗 +3%",
+   "obtain": "料理技能製作",
+   "src": [
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "料理配方材料"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "craft-300"
+  },
+  {
+   "tab": "mat",
+   "name": "운철 광석(隕鐵礦石)",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "新採集物(採礦);用於隕鐵錠。센마이 평원 NPC 일레인 可以 100 個換 가죽+ ×3",
+   "obtain": "新採集物(採礦);用於隕鐵錠。센마이 평원 NPC 일레인 可以 100 個換 가죽+ ×3",
+   "src": [
+    "inv_proc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-301"
+  },
+  {
+   "tab": "mat",
+   "name": "최상급 양털+",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "新採集物(剪羊毛)",
+   "obtain": "新採集物(剪羊毛)",
+   "src": [
+    "inv_proc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-302"
+  },
+  {
+   "tab": "mat",
+   "name": "최상급 통나무+",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "新採集物(伐木);일레인 100 個換 단단한 통나무 ×3",
+   "obtain": "新採集物(伐木);일레인 100 個換 단단한 통나무 ×3",
+   "src": [
+    "inv_proc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-303"
+  },
+  {
+   "tab": "mat",
+   "name": "최상급 생가죽+",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "新採集物(剝皮)",
+   "obtain": "新採集物(剝皮)",
+   "src": [
+    "inv_proc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-304"
+  },
+  {
+   "tab": "mat",
+   "name": "진정초",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "新藥草;德爾(델) 可用 파란 수국 ×10 交換 ×10",
+   "obtain": "新藥草;德爾(델) 可用 파란 수국 ×10 交換 ×10",
+   "src": [
+    "inv_proc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-305"
+  },
+  {
+   "tab": "mat",
+   "name": "솔솔 버섯",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "新菇類採集物",
+   "obtain": "新菇類採集物",
+   "src": [
+    "inv_proc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-306"
+  },
+  {
+   "tab": "mat",
+   "name": "황혼잠자리 / 나비잠자리",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "新昆蟲(捕蟲網)",
+   "obtain": "新昆蟲(捕蟲網)",
+   "src": [
+    "inv_proc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-307"
+  },
+  {
+   "tab": "mat",
+   "name": "벼락 맞은 나뭇가지",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "新採集物;用於幻影粉",
+   "obtain": "新採集物;用於幻影粉",
+   "src": [
+    "inv_proc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-308"
+  },
+  {
+   "tab": "mat",
+   "name": "쌀 / 찻잎",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "新農作物/茶樹採集",
+   "obtain": "新農作物/茶樹採集",
+   "src": [
+    "inv_proc"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-309"
+  },
+  {
+   "tab": "mat",
+   "name": "파란 수국",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "伊曼馬哈 採集物,可向 델 換 화살꽃/숨숨꽃/생채기꽃/진정초",
+   "obtain": "伊曼馬哈 採集物,可向 델 換 화살꽃/숨숨꽃/생채기꽃/진정초",
+   "src": [
+    "inv_trade"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-310"
+  },
+  {
+   "tab": "mat",
+   "name": "황금 사과 / 황금 우유 / 황금 네잎 클로버 / 황금 이끼 / 황금 부스러기 / 황금 줄기 / 황금 나뭇가지",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "S1 新增「黃金採集物」,可半無限採集(蘋果樹、乳牛、水井、藥草、礦石/鋤地、收割、茶樹/雷擊樹)",
+   "obtain": "S1 新增「黃金採集物」,可半無限採集(蘋果樹、乳牛、水井、藥草、礦石/鋤地、收割、茶樹/雷擊樹)",
+   "src": [
+    "inv_patch"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-311"
+  },
+  {
+   "tab": "mat",
+   "name": "증폭의 파편 / 거대한 증폭의 파편",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "附魔增幅材料;S1 地城與獵場掉落",
+   "obtain": "附魔增幅材料;S1 地城與獵場掉落",
+   "src": [
+    "vortex"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-312"
+  },
+  {
+   "tab": "mat",
+   "name": "미지의 룬 조각",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "★7 史詩符文升級失敗或分解 ★8 時取得(同部位),100 個換 미지의 룬",
+   "obtain": "★7 史詩符文升級失敗或分解 ★8 時取得(同部位),100 個換 미지의 룬",
+   "src": [
+    "blog_lohol"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-313"
+  },
+  {
+   "tab": "mat",
+   "name": "심연의 마석 / 변이된 심연의 마석",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "新 바리 어비스 掉落的新資源",
+   "obtain": "新 바리 어비스 掉落的新資源",
+   "src": [
+    "inv_patch"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-314"
+  },
+  {
+   "tab": "mat",
+   "name": "초월의 정수",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "미스틱 던전 報酬;★10 版本來自深層地城",
+   "obtain": "미스틱 던전 報酬;★10 版本來自深層地城",
+   "src": [
+    "inv_patch"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-315"
+  },
+  {
+   "tab": "mat",
+   "name": "빛의 흔적",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "聖騎士等級(2026-02 開放至 Lv10)提升材料",
+   "obtain": "聖騎士等級(2026-02 開放至 Lv10)提升材料",
+   "src": [
+    "nippon_pal"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-316"
+  },
+  {
+   "tab": "mat",
+   "name": "마력 회로",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "타바르타스 레이드 掉落;超越刻印材料",
+   "obtain": "타바르타스 레이드 掉落;超越刻印材料",
+   "src": [
+    "inv_trans"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-317"
+  },
+  {
+   "tab": "mat",
+   "name": "미스틱 던전 차원 열쇠",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "進入미스틱 던전 用;低機率掉落、通行證等",
+   "obtain": "進入미스틱 던전 用;低機率掉落、通行證等",
+   "src": [
+    "vortex"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-318"
+  },
+  {
+   "tab": "mat",
+   "name": "거대한 룬의 파편",
+   "slot": "材料",
+   "type": "材料",
+   "grade": "S1",
+   "effect": "S1 地城/獵場掉落",
+   "obtain": "S1 地城/獵場掉落",
+   "src": [
+    "vortex"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-319"
+  },
+  {
+   "tab": "mat",
+   "name": "NPC 交換:델렌",
+   "slot": "以物易物",
+   "type": "NPC 交換",
+   "grade": "伊曼馬哈",
+   "effect": "호박 수프 ×2 → 최상급 가죽+ 或 최상급 목재+(各每日 2 次)",
+   "obtain": "伊曼馬哈 NPC,多數每日重置",
+   "src": [
+    "inv_trade"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-320"
+  },
+  {
+   "tab": "mat",
+   "name": "NPC 交換:엘레노아",
+   "slot": "以物易物",
+   "type": "NPC 交換",
+   "grade": "伊曼馬哈",
+   "effect": "녹차 크레이프 케이크 ×2 → 최상급 옷감+(每日 2 次)",
+   "obtain": "伊曼馬哈 NPC,多數每日重置",
+   "src": [
+    "inv_trade"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-321"
+  },
+  {
+   "tab": "mat",
+   "name": "NPC 交換:오슬라",
+   "slot": "以物易物",
+   "type": "NPC 交換",
+   "grade": "伊曼馬哈",
+   "effect": "카레라이스 ×1 → 철괴 ×5;카레라이스 ×2 → 운철괴 ×1(每日 2 次)",
+   "obtain": "伊曼馬哈 NPC,多數每日重置",
+   "src": [
+    "inv_trade"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-322"
+  },
+  {
+   "tab": "mat",
+   "name": "NPC 交換:크레이그",
+   "slot": "以物易物",
+   "type": "NPC 交換",
+   "grade": "伊曼馬哈",
+   "effect": "금은 매운탕 ×1 → 最上級 耐熱/防寒/絕緣/祝福/封印 繃帶 ×3(帳號每日 1 次)",
+   "obtain": "伊曼馬哈 NPC,多數每日重置",
+   "src": [
+    "inv_trade"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-323"
+  },
+  {
+   "tab": "mat",
+   "name": "NPC 交換:고든",
+   "slot": "以物易物",
+   "type": "NPC 交換",
+   "grade": "伊曼馬哈",
+   "effect": "쌀 ×30 → 밀가루 ×10(5 次);발효된 찻잎 ×10 → 묵직한 감자 ×5",
+   "obtain": "伊曼馬哈 NPC,多數每日重置",
+   "src": [
+    "inv_trade"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-324"
+  },
+  {
+   "tab": "mat",
+   "name": "NPC 交換:도나",
+   "slot": "以物易物",
+   "type": "NPC 交換",
+   "grade": "伊曼馬哈",
+   "effect": "호박 파이 ×3 → 聖水 10 個箱",
+   "obtain": "伊曼馬哈 NPC,多數每日重置",
+   "src": [
+    "inv_trade"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-325"
+  },
+  {
+   "tab": "mat",
+   "name": "NPC 交換:갈빈",
+   "slot": "以物易物",
+   "type": "NPC 交換",
+   "grade": "伊曼馬哈",
+   "effect": "분해된 장비 부품 ×1000 → 튼튼한 밧줄",
+   "obtain": "伊曼馬哈 NPC,多數每日重置",
+   "src": [
+    "inv_trade"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "mat-326"
+  },
+  {
+   "tab": "skill",
+   "name": "팔라딘 변신(聖騎士變身)",
+   "slot": "變身",
+   "type": "聖騎士",
+   "grade": "S1",
+   "effect": "全職業共通。20 秒內 攻擊 +5%、防禦 +10%、最大 HP +10%、每秒回復 5% HP;開始時有演出與短暫無敵。量表隨終極技量表一起上升,不能與終極技同時用。每個區域(團本/深淵每區)限用 1 次,坐營火可恢復。",
+   "obtain": "主線「여신강림 3장:팔라딘」中「갈라진 선택」任務完成後解鎖",
+   "src": [
+    "inv_patch",
+    "blog_lohol",
+    "namu_trans"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "skill-327"
+  },
+  {
+   "tab": "skill",
+   "name": "팔라딘 변신 해제(解除變身)",
+   "slot": "變身",
+   "type": "聖騎士",
+   "grade": "S1",
+   "effect": "變身中終極技按鈕改為「解除變身」;20 秒到或手動解除時,對周圍敵人造成傷害並暈眩。",
+   "obtain": "變身中自動可用",
+   "src": [
+    "inv_patch",
+    "blog_lohol"
+   ],
+   "unconfirmed": [
+    "傷害係數",
+    "暈眩秒數"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "skill-328"
+  },
+  {
+   "tab": "skill",
+   "name": "정의(正義)",
+   "slot": "聖騎士能力值",
+   "type": "聖騎士",
+   "grade": "S1",
+   "effect": "常駐加到攻擊力,提升戰鬥力",
+   "obtain": "解鎖變身後出現",
+   "src": [
+    "blog_lohol",
+    "namu_trans"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "skill-329"
+  },
+  {
+   "tab": "skill",
+   "name": "질서(秩序)",
+   "slot": "聖騎士能力值",
+   "type": "聖騎士",
+   "grade": "S1",
+   "effect": "常駐加到防禦力,提升戰鬥力",
+   "obtain": "解鎖變身後出現",
+   "src": [
+    "blog_lohol",
+    "namu_trans"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "skill-330"
+  },
+  {
+   "tab": "skill",
+   "name": "심판(審判)",
+   "slot": "聖騎士能力值",
+   "type": "聖騎士",
+   "grade": "S1",
+   "effect": "僅變身中提升攻擊力",
+   "obtain": "解鎖變身後出現",
+   "src": [
+    "blog_lohol",
+    "namu_trans"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "skill-331"
+  },
+  {
+   "tab": "skill",
+   "name": "가호(加護)",
+   "slot": "聖騎士能力值",
+   "type": "聖騎士",
+   "grade": "S1",
+   "effect": "僅變身中提升防禦力",
+   "obtain": "解鎖變身後出現",
+   "src": [
+    "blog_lohol",
+    "namu_trans"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "skill-332"
+  },
+  {
+   "tab": "skill",
+   "name": "신성력(神聖力)",
+   "slot": "聖騎士能力值",
+   "type": "聖騎士",
+   "grade": "S1",
+   "effect": "提升 正義、審判",
+   "obtain": "解鎖變身後出現",
+   "src": [
+    "blog_lohol",
+    "namu_trans"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "skill-333"
+  },
+  {
+   "tab": "skill",
+   "name": "항마력(抗魔力)",
+   "slot": "聖騎士能力值",
+   "type": "聖騎士",
+   "grade": "S1",
+   "effect": "提升 秩序、加護",
+   "obtain": "解鎖變身後出現",
+   "src": [
+    "blog_lohol",
+    "namu_trans"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "skill-334"
+  },
+  {
+   "tab": "skill",
+   "name": "팔라딘 레벨 / 아티팩트",
+   "slot": "成長",
+   "type": "聖騎士",
+   "grade": "S1 後續",
+   "effect": "2026-02-12 聖騎士等級開放到 Lv10,用「빛의 흔적」提升。神器(아티팩트)共 5 色,最多裝 5 個。例:「분쇄」無防備傷害 +8%(追加 HP +781、正義 +133、秩序 +133);「수호」變身中受傷 -9%。",
+   "obtain": "神器由 타바르타스 / 에이렐 레이드 取得",
+   "src": [
+    "namu_trans",
+    "nippon_pal"
+   ],
+   "unconfirmed": [
+    "全部神器列表與數值"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "skill-335"
+  },
+  {
+   "tab": "skill",
+   "name": "브레이크 익스텐드(破防延長)",
+   "slot": "共通系統",
+   "type": "戰鬥系統",
+   "grade": "S1",
+   "effect": "延長被破防目標的破防時間。分 打擊/暈眩/精神/魅惑/冰結/石化 6 種;每名角色對每個目標只套用一次,多人同時施加效果遞減。",
+   "obtain": "全職業平衡更新",
+   "src": [
+    "inv_patch"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "skill-336"
+  },
+  {
+   "tab": "drop",
+   "name": "페카 고분(佩卡古墳)",
+   "slot": "센마이 평원",
+   "type": "地城",
+   "grade": "Lv65+",
+   "effect": "推薦等級 1F 66/82/97、2F 67/83/97(普通/困難/非常困難);深層 1~2F 95。BOSS:1F 갈퀴 날개 → 되살아난 메탈 오거 → 데미리치;2F 그림리퍼 → 되살아난 보병대장 → 밴시。深層(2026-06 追加)掉落 ★5~★7 S2 符文(紋章除外)、★10 超越精華等 S2 超越刻印材料。",
+   "obtain": "入場 Lv65",
+   "src": [
+    "thewiki_dg",
+    "inv_patch",
+    "mabiwiki_sen"
+   ],
+   "unconfirmed": [
+    "S1 當時普通層的完整掉落表"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "drop-337"
+  },
+  {
+   "tab": "drop",
+   "name": "페론 고분(佩倫古墳)",
+   "slot": "센마이 평원",
+   "type": "地城",
+   "grade": "Lv68+",
+   "effect": "推薦等級 1F 69/84/98、2F 73/85/98。BOSS:1F 방랑자 할로우 나이트 → 왕의 묘지기 → 되살아난 호위기사;2F 지휘관 할로우 나이트 → 되살아난 트롤 → 마스터리치。2F 3 區實測掉落:刻眼武器/防具/飾品、新附魔碎片 0~1、碎寶石 4~5 種、符文碎片約 10(最多 20)、增幅碎片約 5、符文刻印裝備、Mystic Dice;另可能出 神話符文裝備、藍月印章、巨大符文碎片、新附魔完成品、미스틱 차원 열쇠、菁英紋章。",
+   "obtain": "入場 Lv68",
+   "src": [
+    "thewiki_dg",
+    "vortex",
+    "inv_patch"
+   ],
+   "unconfirmed": [
+    "各物品掉落率"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "drop-338"
+  },
+  {
+   "tab": "drop",
+   "name": "센마이 평원 사냥터(森麥平原獵場)",
+   "slot": "센마이 평원",
+   "type": "獵場",
+   "grade": "S1",
+   "effect": "調查任務最高難度報酬:約 55,000 金、刻眼飾品、增幅碎片、稀有紋章符文、各種生活材料;另可能出 神話符文裝備、藍月印章、巨大符文碎片、新附魔完成品、미스틱 차원 열쇠(獵場不出菁英紋章)。新野外 BOSS 토르모그(有擊殺稱號)。",
+   "obtain": "位於 반호르 北方",
+   "src": [
+    "vortex",
+    "inv_patch",
+    "mabiwiki_sen"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "drop-339"
+  },
+  {
+   "tab": "drop",
+   "name": "바리 어비스(바리深淵):지하 대공동 / 혼돈의 신전 / 부활의 신단",
+   "slot": "바리",
+   "type": "深淵",
+   "grade": "Lv85",
+   "effect": "2025-10-02 開放。BOSS 마라크、베스키아、네베론。戰力門檻 入門 20,000 / 困難 30,000 / 非常困難 35,000,需達成時間挑戰才能進下一難度。掉落 3205 骰子、심연의 마석、변이된 심연의 마석,以及 S1 符文。",
+   "obtain": "Lv85 + 前置任務(이비 찾기)",
+   "src": [
+    "inv_patch",
+    "gametoc"
+   ],
+   "unconfirmed": [
+    "各 BOSS 專屬掉落表",
+    "BOSS 名 베스키아、네베론(先前媒體報導,本次未再核對)"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "drop-340"
+  },
+  {
+   "tab": "drop",
+   "name": "미스틱 던전(神秘地城)",
+   "slot": "—",
+   "type": "單人地城",
+   "grade": "S1",
+   "effect": "單人擊殺 미스틱 골렘;報酬為刻有 ★2 高級~★8 神話 符文的裝備與 超越精華。神話符文主要來源。",
+   "obtain": "僅能用 미스틱 던전 차원 열쇠 進入",
+   "src": [
+    "inv_patch"
+   ],
+   "unconfirmed": [
+    "神話掉率"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "drop-341"
+  },
+  {
+   "tab": "drop",
+   "name": "콜헨 북쪽/남쪽 폐허 심층",
+   "slot": "콜헨",
+   "type": "深層地城",
+   "grade": "Lv80 / Lv85",
+   "effect": "S1 新增深層地城。",
+   "obtain": "入場 Lv80 / Lv85",
+   "src": [
+    "inv_patch"
+   ],
+   "unconfirmed": [
+    "掉落表"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "drop-342"
+  },
+  {
+   "tab": "drop",
+   "name": "바리 1광구 / 2광구 매우 어려움",
+   "slot": "바리",
+   "type": "地城難度",
+   "grade": "Lv80 / Lv81",
+   "effect": "新增「非常困難」難度。另 구름 황야 新增非常困難(Lv74);週間副本(黃金/觸媒/寶石)各加第 4 階。",
+   "obtain": "—",
+   "src": [
+    "inv_patch"
+   ],
+   "unconfirmed": [
+    "掉落表"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "drop-343"
+  },
+  {
+   "tab": "fashion",
+   "name": "S1 新傳說時裝 / 季節套裝 / 幸運箱時裝 2 種 / 冒險家高級通行證時裝",
+   "slot": "時裝",
+   "type": "時裝",
+   "grade": "S1",
+   "effect": "Inven 整理外觀圖(見來源)。時裝套裝效果上調:如 3 件 全能力 +90→+155、4~5 件 攻/防 +175→+310(高稀有度)。",
+   "obtain": "付費抽、季節套裝、幸運箱、通行證",
+   "src": [
+    "inv_cos",
+    "inv_patch"
+   ],
+   "img": "https://upload3.inven.co.kr/upload/2025/09/24/bbs/i1180234034.png",
+   "unconfirmed": [
+    "各時裝名稱與個別數值"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "id": "fashion-344"
+  },
+  {
+   "tab": "fashion",
+   "name": "큰북(大鼓)",
+   "slot": "樂器",
+   "type": "樂器",
+   "grade": "S1",
+   "effect": "新樂器",
+   "obtain": "NPC 네일 商店",
+   "src": [
+    "inv_patch",
+    "blog_lohol"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "unconfirmed": [],
+   "img": null,
+   "id": "fashion-345"
+  },
+  {
+   "tab": "fashion",
+   "name": "坐騎",
+   "slot": "坐騎",
+   "type": "坐騎",
+   "grade": "—",
+   "effect": "可取得的資料中沒有 S1 新坐騎。",
+   "obtain": "—",
+   "src": [
+    "inv_patch"
+   ],
+   "unconfirmed": [
+    "是否有新坐騎"
+   ],
+   "cls": [
+    "全職業"
+   ],
+   "img": null,
+   "id": "fashion-346"
   }
  ],
- "unconfirmed": [
-  "官方 9/25 更新說明(Devnote 3303715)為動態頁面,內文無法讀取;本站內容主要來自 Inven 玩家整理、媒體與展示會整理。",
-  "namu.wiki 被站方擋下,無法讀取(僅取得搜尋結果摘要),因此本站未引用其內文。",
-  "巴哈姆特:只找到台服玩家討論串(內含台服公告抄錄與玩家推測),沒有找到巴哈對韓服 S1 的完整整理文。",
-  "DCinside:只取得維護公告轉載,沒有取得玩家討論整理。",
-  "9/25 維護補償品項:轉載文以圖片呈現,未取得具體內容。",
-  "9/25 上線後的完整「確認中現象」清單:未取得。",
-  "盜賊系平衡調整的小職業歸屬、時裝套裝第一組的稀有度:原整理文欄位缺漏。",
-  "센마이 平原位置(班霍爾北方 vs 伊門瑪哈東方)與 ★8 飾品符文數量(152 vs 各職業 2 種)口徑不一致。",
-  "聖騎士變身條與必殺條是否分開累積:展示會整理與後來台服公告抄錄說法不同。",
-  "專有名詞(地名、人名、技能名、職業名)的中文譯名多為直譯,台服正式用詞未確認;已盡量保留韓文原名。",
-  "S1 後續更新(2026-01~04)來自粉絲 Wiki,未逐一對照官方原文。",
-  "台服何時、以何內容實裝 S1 相當更新:無官方公告,未確認。"
+ "timeline": [
+  {
+   "date": "2025-09-19",
+   "text": "展示會公開 S1 新傳說符文與技能符文"
+  },
+  {
+   "date": "2025-09-25",
+   "text": "S1「팔라딘」改版:伊曼馬哈、森麥平原、佩卡/佩倫古墳、聖騎士變身、★8 符文、Lv85"
+  },
+  {
+   "date": "2025-10-02",
+   "text": "新 바리 어비스 3 種開放"
+  },
+  {
+   "date": "2025-11-13",
+   "text": "타바르타스 團本與超越刻印"
+  },
+  {
+   "date": "2026-02-12",
+   "text": "聖騎士等級開放至 Lv10"
+  },
+  {
+   "date": "2026-06-25",
+   "text": "「빛과 어둠」更新:深層古墳(S2 符文)"
+  }
  ]
 }
